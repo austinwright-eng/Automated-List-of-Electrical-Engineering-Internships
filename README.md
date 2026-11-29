@@ -8,7 +8,7 @@
 
 ### 434 open roles (300 listed below) · 16 new this week
 
-4,811 employers tracked · data as of Nov 29, 2026 at 18:49 UTC
+4,811 employers tracked · data as of Nov 29, 2026 at 19:19 UTC
 
 _316 have a cycle the employer stated · 118 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -307,7 +307,7 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Neuralink | Electrical Test Engineer Intern | [Apply](https://boards.greenhouse.io/neuralink/jobs/8197808003?gh_jid=8197808003) | South San Francisco +2 more | Python, C++, Rust | Nov 24, 2026 |
 | Ralliant | Hardware Engineering Co-Op | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10451) | Solon, OH, United States | No skills listed | Nov 24, 2026 |
 | Samsung | Intern, RF Analog Circuit Design Engineer | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8213439003) | San Jose, California, United States | Python, Verilog | Nov 24, 2026 |
-| First Quality | Controls Engineering Intern 🆕 | [Apply](https://firstquality.wd5.myworkdayjobs.com/firstquality/job/US-PA-Lewistown/Controls-Engineering-Intern_R12442) | US PA Lewistown | No skills listed | Nov 23, 2026 |
+| First Quality | Controls Engineering Intern | [Apply](https://firstquality.wd5.myworkdayjobs.com/firstquality/job/US-PA-Lewistown/Controls-Engineering-Intern_R12442) | US PA Lewistown | No skills listed | Nov 23, 2026 |
 | Rockwell Automation ✓ | Intern, Mechatronics & Electromag​netics | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/Intern--Mechatronics---Electromagnetics_R26-8372-1) | Mequon, Wisconsin, United States | No skills listed | Nov 23, 2026 |
 | Legrand | Electrical Engineering Intern | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1948) | Canonsburg, PA, United States | No skills listed | Nov 23, 2026 |
 | Samsung | Intern, Serdes Analog Design Engineer | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197312003) | San Jose, California, United States | Python, MATLAB, Verilog | Nov 19, 2026 |
@@ -439,7 +439,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,058 of 5,108 registered boards returned successfully across 14 ATS platforms (63% of boards attempted, 59% of the full registry) · completed in 1168.1s · 91 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 3,014 of 5,108 registered boards returned successfully across 14 ATS platforms (62% of boards attempted, 59% of the full registry) · completed in 1147.6s · 88 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 
