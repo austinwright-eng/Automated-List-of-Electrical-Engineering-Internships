@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-30T00:49:52Z",
- "fetched_at": "2026-11-30T00:49:52Z",
- "duration_seconds": 1159.7,
+ "generated_at": "2026-11-30T01:21:00Z",
+ "fetched_at": "2026-11-30T01:21:00Z",
+ "duration_seconds": 1230.9,
  "companies_total": 5108,
  "companies_by_source": {
   "greenhouse": 1130,
@@ -19,32 +19,34 @@
   "jazzhr": 1,
   "icims": 1
  },
- "quarantined": 324,
+ "quarantined": 313,
  "workday_quarantined": 0,
- "fetched_ok": 3019,
- "fetch_errors": 1765,
+ "fetched_ok": 3081,
+ "fetch_errors": 1714,
  "errors_by_source": {
-  "workday": 1765
+  "workday": 1704,
+  "ashby": 1,
+  "workable": 9
  },
- "fetch_success_rate": 0.631,
- "fetch_success_rate_registry": 0.591,
- "snapshots_complete": 2931,
- "snapshots_partial": 88,
+ "fetch_success_rate": 0.643,
+ "fetch_success_rate_registry": 0.603,
+ "snapshots_complete": 2992,
+ "snapshots_partial": 89,
  "partial_by_reason": {
-  "result-cap": 88
+  "result-cap": 89
  },
  "degraded_fetches": 0,
- "roles_matched": 186,
- "dropped_no_year_in_title": 123,
+ "roles_matched": 184,
+ "dropped_no_year_in_title": 128,
  "dropped_offcycle_by_text": 39,
- "roles_cycle_inferred": 117,
+ "roles_cycle_inferred": 116,
  "roles_by_source": {
   "amazon": 8,
   "ashby": 18,
   "greenhouse": 65,
   "icims": 6,
   "lever": 15,
-  "oracle": 82,
+  "oracle": 81,
   "rippling": 4,
   "smartrecruiters": 8,
   "workday": 227
@@ -52,13 +54,13 @@
  "roles_by_cycle": {
   "Summer 2027": 306,
   "Fall 2026": 10,
-  "Not stated": 117
+  "Not stated": 116
  },
  "roles_by_region": {
-  "US": 433
+  "US": 432
  },
  "sponsorship_counts": {
-  "unknown": 319,
+  "unknown": 318,
   "citizens-only": 71,
   "no-sponsorship": 41,
   "offers": 2
@@ -68,7 +70,7 @@
  "enrichment_detail_fetches": 0,
  "purged_this_run": 0,
  "new_this_run": 0,
- "open_total": 433,
+ "open_total": 432,
  "detection_latency": {
   "median_minutes": 38.8,
   "p95_minutes": 1099.9,
@@ -77,9 +79,9 @@
   "basis": "roles published in the window with an exact source timestamp"
  },
  "posting_lifetime": {
-  "median_days": 24,
-  "sample_size": 113
+  "median_days": 23.5,
+  "sample_size": 114
  },
  "role_scope": "ee",
- "rendered_at": "2026-11-30T00:49:53Z"
+ "rendered_at": "2026-11-30T01:21:00Z"
 }
