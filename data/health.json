@@ -985,8 +985,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/saronic?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "lever:secureframe": {
-    "consecutive_failures": 7,
-    "last_attempt_at": "2026-11-28T21:50:29Z",
+    "consecutive_failures": 8,
+    "last_attempt_at": "2026-12-01T22:21:16Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/secureframe?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "lever:sensortower": {
@@ -1050,29 +1050,39 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/xpansiv?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "oracle:emje.fa.us6.oraclecloud.com:cx_1001": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-01T21:50:42Z",
-    "last_error": "ReadTimeout: "
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-01T22:21:16Z",
+    "last_error": "pagination-stalled"
   },
   "oracle:fa-eqsg-saasfaprod1.fa.ocs.oraclecloud.com:cx_1": {
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-01T22:21:16Z",
+    "last_error": "ReadTimeout: "
+  },
+  "oracle:fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com:cx_2": {
     "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-01T21:50:42Z",
-    "last_error": "HTTPStatusError: Server error '504 Gateway Time-out' for url 'https://fa-eqsg-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitio"
+    "last_attempt_at": "2026-12-01T22:21:16Z",
+    "last_error": "ReadTimeout: "
   },
   "oracle:fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com:cx_2001": {
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-01T22:21:16Z",
+    "last_error": "HTTPStatusError: Server error '502 Bad Gateway' for url 'https://fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList"
+  },
+  "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:cx_1": {
     "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-01T21:50:42Z",
-    "last_error": "HTTPStatusError: Server error '504 Gateway Time-out' for url 'https://fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitio"
+    "last_attempt_at": "2026-12-01T22:21:16Z",
+    "last_error": "HTTPStatusError: Server error '502 Bad Gateway' for url 'https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList"
   },
   "oracle:hdhl.fa.us6.oraclecloud.com:cx_1": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-01T21:50:42Z",
-    "last_error": "HTTPStatusError: Server error '502 Bad Gateway' for url 'https://hdhl.fa.us6.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocat"
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-01T22:21:16Z",
+    "last_error": "board deadline exceeded (180s)"
   },
   "oracle:ibqbjb.fa.ocs.oraclecloud.com:cx_1": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-01T21:50:42Z",
-    "last_error": "HTTPStatusError: Server error '504 Gateway Time-out' for url 'https://ibqbjb.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.seconda"
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-01T22:21:16Z",
+    "last_error": "HTTPStatusError: Server error '502 Bad Gateway' for url 'https://ibqbjb.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLoc"
   },
   "recruitee:1x": {
     "consecutive_failures": 24,
