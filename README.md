@@ -8,7 +8,7 @@
 
 ### 436 open roles (300 listed below) · 21 new this week
 
-4,811 employers tracked · data as of Dec 03, 2026 at 22:20 UTC
+4,811 employers tracked · data as of Dec 03, 2026 at 22:49 UTC
 
 _317 have a cycle the employer stated · 119 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -95,7 +95,7 @@ If it helps you, a star means a lot and tells me to keep going.
 | WSP | Electrical Engineering (Substation) Intern - Summer 2027 🆕 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100501) | Hailey, ID, United States | No skills listed | Dec 02, 2026 |
 | WSP | Electrical Engineering (Substation) Intern - Spring/Summer 2027 🆕 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100502) | Hailey, ID, United States | No skills listed | Dec 02, 2026 |
 | Rivet Industries | Intern, Hardware Engineering (Summer 2027) 🛂 🆕 | [Apply](https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735) | San Jose, CA | No skills listed | Dec 02, 2026 |
-| Samsung Research America ✓ | 2027 Summer Intern, AI Algorithm Design for 6G Wireless Communicat​ion 🆕 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8962812002) | 6105 Tennyson Pkwy +2 more | Python, C++, MATLAB | Dec 01, 2026 |
+| Samsung Research America ✓ | 2027 Summer Intern, AI Algorithm Design for 6G Wireless Communicat​ion | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8962812002) | 6105 Tennyson Pkwy +2 more | Python, C++, MATLAB | Dec 01, 2026 |
 | Mission Critical Group | 2027 Summer Internship - Electrical Engineering | [Apply](https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017164956) | Belle Chasse, Louisiana, United States | No skills listed | Dec 01, 2026 |
 | Bosch ✓ | Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164349935) | Atlanta, GA, United States | Python, JavaScript, LLMs | Nov 30, 2026 |
 | Allegion | Summer Intern - Controls Engineering | [Apply](https://allegion.wd5.myworkdayjobs.com/careers/job/Indianapolis-IN---Tobey-Dr/Summer-Intern---Controls-Engineering_JR38425-1) | Indianapol​is, IN - Tobey Dr | No skills listed | Nov 25, 2026 |
@@ -441,7 +441,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,015 of 5,108 registered boards returned successfully across 14 ATS platforms (63% of boards attempted, 59% of the full registry) · completed in 1176.9s · 90 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 3,015 of 5,108 registered boards returned successfully across 14 ATS platforms (63% of boards attempted, 59% of the full registry) · completed in 1160.1s · 89 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 
