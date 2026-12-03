@@ -209,6 +209,11 @@
     "last_attempt_at": "2026-12-02T18:50:21Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/levels?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
+  "ashby:limble": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-03T07:49:44Z",
+    "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/limble?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
+  },
   "ashby:lindy": {
     "consecutive_failures": 44,
     "last_attempt_at": "2026-12-02T18:50:21Z",
@@ -1048,6 +1053,11 @@
     "consecutive_failures": 44,
     "last_attempt_at": "2026-12-02T18:50:21Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/xpansiv?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+  },
+  "oracle:efet.fa.us2.oraclecloud.com:cx_1009": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-03T07:49:44Z",
+    "last_error": "HTTPStatusError: Server error '502 Bad Gateway' for url 'https://efet.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocat"
   },
   "recruitee:1x": {
     "consecutive_failures": 25,
