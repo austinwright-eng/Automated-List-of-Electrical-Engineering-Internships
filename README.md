@@ -8,7 +8,7 @@
 
 ### 429 open roles (296 listed below) · 22 new this week
 
-4,811 employers tracked · data as of Dec 04, 2026 at 00:50 UTC
+4,811 employers tracked · data as of Dec 04, 2026 at 01:20 UTC
 
 _318 have a cycle the employer stated · 111 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -310,7 +310,7 @@ These postings never name a cycle — not in the title, not in the posting text 
 | National Laboratory of the Rockies | Graduate Intern - Power System Protection Study for IBRs and Data Centers 🆕 | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Power-System-Protection-Study-for-IBRs-and-Data-Centers_R14655) | Golden, CO | No skills listed | Dec 02, 2026 |
 | General Dynamics Mission Systems | Electrical Engineering Intern 🇺🇸 🆕 | [Apply](https://careers-gdms.icims.com/jobs/85860/electrical-engineering-intern/job?in_iframe=1) | Florham Park, NJ, US | No skills listed | Dec 02, 2026 |
 | Emerson Electric | Hardware Engineering Intern - Digital 🛂 🆕 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008993) | Austin, TX, United States | Verilog | Dec 02, 2026 |
-| Intuitive Surgical ✓ | Embedded Software Engineering Intern 🆕 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668489) | Sunnyvale, CA, United States | Python, C++, Linux | Dec 02, 2026 |
+| Intuitive Surgical ✓ | Embedded Software Engineering Intern | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668489) | Sunnyvale, CA, United States | Python, C++, Linux | Dec 02, 2026 |
 | Rocket Lab | RF Design Intern 🇺🇸 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8217182003) | Long Beach, CA | No skills listed | Dec 01, 2026 |
 | General Dynamics Mission Systems | Electrical Design Intern Engineer -Hardware 🇺🇸 | [Apply](https://careers-gdms.icims.com/jobs/82923/electrical-design-intern-engineer--hardware/job?in_iframe=1) | Pittsfield, MA, US | No skills listed | Nov 28, 2026 |
 | Neuralink | Electrical Test Engineer Intern | [Apply](https://boards.greenhouse.io/neuralink/jobs/8197808003?gh_jid=8197808003) | South San Francisco +2 more | Python, C++, Rust | Nov 24, 2026 |
@@ -437,7 +437,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,090 of 5,108 registered boards returned successfully across 14 ATS platforms (64% of boards attempted, 60% of the full registry) · completed in 1185.7s · 96 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 3,063 of 5,108 registered boards returned successfully across 14 ATS platforms (64% of boards attempted, 60% of the full registry) · completed in 1159.2s · 91 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 
