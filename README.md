@@ -8,7 +8,7 @@
 
 ### 431 open roles (299 listed below) · 26 new this week
 
-4,811 employers tracked · data as of Dec 04, 2026 at 16:20 UTC
+4,811 employers tracked · data as of Dec 04, 2026 at 16:51 UTC
 
 _318 have a cycle the employer stated · 113 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -312,7 +312,7 @@ These postings never name a cycle — not in the title, not in the posting text 
 | National Laboratory of the Rockies | Graduate Intern - Integration and Impact of Large Data Centers on Power Systems 🆕 | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Integration-and-Impact-of-Large-Data-Centers-on-Power-Systems_R14656) | Golden, CO | No skills listed | Dec 02, 2026 |
 | National Laboratory of the Rockies | Graduate Intern - Power System Protection Study for IBRs and Data Centers 🆕 | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Power-System-Protection-Study-for-IBRs-and-Data-Centers_R14655) | Golden, CO | No skills listed | Dec 02, 2026 |
 | General Dynamics Mission Systems | Electrical Engineering Intern 🇺🇸 🆕 | [Apply](https://careers-gdms.icims.com/jobs/85860/electrical-engineering-intern/job?in_iframe=1) | Florham Park, NJ, US | No skills listed | Dec 02, 2026 |
-| Emerson Electric | Hardware Engineering Intern - Digital 🛂 🆕 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008993) | Austin, TX, United States | Verilog | Dec 02, 2026 |
+| Emerson Electric | Hardware Engineering Intern - Digital 🛂 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008993) | Austin, TX, United States | Verilog | Dec 02, 2026 |
 | Intuitive Surgical ✓ | Embedded Software Engineering Intern | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668489) | Sunnyvale, CA, United States | Python, C++, Linux | Dec 02, 2026 |
 | Rocket Lab | RF Design Intern 🇺🇸 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8217182003) | Long Beach, CA | No skills listed | Dec 01, 2026 |
 | General Dynamics Mission Systems | Electrical Design Intern Engineer -Hardware 🇺🇸 | [Apply](https://careers-gdms.icims.com/jobs/82923/electrical-design-intern-engineer--hardware/job?in_iframe=1) | Pittsfield, MA, US | No skills listed | Nov 28, 2026 |
@@ -394,7 +394,7 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Mii | Electrical Engineering Intern | [Apply](https://mii.wd5.myworkdayjobs.com/universityrecruiting/job/Earth-City-Missouri-USA/Electrical-Engineering-Intern_R06665-5) | Earth City, Missouri, USA | No skills listed | Oct 20, 2026 |
 
 <details>
-<summary><strong>Recently closed</strong> — 24 roles that left the list in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 23 roles that left the list in the last 14 days</summary>
 
 _Why each one left is in the last column, because the two reasons carry different evidence. **Gone from feed** = two consecutive complete reads of the employer's board no longer returned it (strong, but not the employer telling us directly). **Out of scope** = still posted, but it no longer passes our filters — our call, not theirs. **Not recorded** = closed before we started tracking the reason._
 
@@ -423,7 +423,6 @@ _Why each one left is in the last column, because the two reasons carry differen
 | SharkNinja | Summer 2027: Control Systems & Algorithms Intern (May to August) | Summer 2027 | 2026-11-23 | gone from feed |
 | KLA | Mechatronics Summer Intern | Summer 2027 | 2026-11-21 | gone from feed |
 | Renesas Electronics | Digital Design Engineer Intern | Summer 2027 | 2026-11-20 | gone from feed |
-| Lightmatter | Laser Firmware Intern - Summer 2027 | Summer 2027 | 2026-11-20 | gone from feed |
 
 </details>
 
@@ -442,7 +441,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,008 of 5,108 registered boards returned successfully across 14 ATS platforms (62% of boards attempted, 58% of the full registry) · completed in 1190.6s · 94 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 3,132 of 5,108 registered boards returned successfully across 14 ATS platforms (65% of boards attempted, 61% of the full registry) · completed in 1271.6s · 97 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 
