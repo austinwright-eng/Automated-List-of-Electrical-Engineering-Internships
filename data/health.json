@@ -1070,29 +1070,14 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/xpansiv?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "oracle:ecsr.fa.us2.oraclecloud.com:cx_1": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-05T03:20:17Z",
-    "last_error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://ecsr.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.second"
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-05T03:49:57Z",
+    "last_error": "HTTPStatusError: Redirect response '302 Moved Temporarily' for url 'https://ecsr.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.sec"
   },
-  "oracle:eczd.fa.us2.oraclecloud.com:cx_1": {
+  "oracle:efet.fa.us2.oraclecloud.com:cx_1009": {
     "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-05T03:20:17Z",
-    "last_error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://eczd.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.second"
-  },
-  "oracle:eeik.fa.us2.oraclecloud.com:cx_1": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-05T03:20:17Z",
-    "last_error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://eeik.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.second"
-  },
-  "oracle:etgi.fa.us8.oraclecloud.com:cx_4005": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-05T03:20:17Z",
-    "last_error": "HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://etgi.fa.us8.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitio"
-  },
-  "oracle:etyy.fa.ap2.oraclecloud.com:cx_1": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-05T03:20:17Z",
-    "last_error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://etyy.fa.ap2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.second"
+    "last_attempt_at": "2026-12-05T03:49:57Z",
+    "last_error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://efet.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.second"
   },
   "recruitee:1x": {
     "consecutive_failures": 25,
