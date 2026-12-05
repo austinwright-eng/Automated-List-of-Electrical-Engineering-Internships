@@ -824,11 +824,6 @@
     "last_attempt_at": "2026-12-04T22:47:17Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/xai/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
-  "jazzhr:spacedynamicslaboratory": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-05T12:19:51Z",
-    "last_error": "malformed-response"
-  },
   "lever:aifund": {
     "consecutive_failures": 44,
     "last_attempt_at": "2026-12-02T18:50:21Z",
@@ -1074,15 +1069,10 @@
     "last_attempt_at": "2026-12-02T18:50:21Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/xpansiv?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
-  "oracle:ehac.fa.us6.oraclecloud.com:cx_1": {
+  "oracle:fa-eqpz-saasfaprod1.fa.ocs.oraclecloud.com:cx_1": {
     "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-05T12:19:51Z",
-    "last_error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://ehac.fa.us6.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.second"
-  },
-  "oracle:hcxs.fa.us2.oraclecloud.com:cx_1": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-05T12:19:51Z",
-    "last_error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://hcxs.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.second"
+    "last_attempt_at": "2026-12-05T12:48:58Z",
+    "last_error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://fa-eqpz-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisi"
   },
   "recruitee:1x": {
     "consecutive_failures": 25,
