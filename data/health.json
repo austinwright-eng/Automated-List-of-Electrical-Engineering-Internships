@@ -1074,21 +1074,6 @@
     "last_attempt_at": "2026-12-05T04:30:40Z",
     "last_error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://efet.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.second"
   },
-  "oracle:fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com:cx_1": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T07:20:17Z",
-    "last_error": "HTTPStatusError: Redirect response '302 Moved Temporarily' for url 'https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requ"
-  },
-  "oracle:fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com:cx_2": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T07:20:17Z",
-    "last_error": "HTTPStatusError: Redirect response '302 Moved Temporarily' for url 'https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requ"
-  },
-  "oracle:ibqbjb.fa.ocs.oraclecloud.com:cx_1": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-05T07:20:17Z",
-    "last_error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://ibqbjb.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.seco"
-  },
   "recruitee:1x": {
     "consecutive_failures": 25,
     "last_attempt_at": "2026-12-02T18:50:21Z",
@@ -1178,11 +1163,6 @@
     "consecutive_failures": 10,
     "last_attempt_at": "2026-12-04T07:21:06Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/mistywest/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
-  },
-  "workable:mlabs": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-05T07:20:17Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/mlabs/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
   },
   "workable:motia": {
     "consecutive_failures": 9,
