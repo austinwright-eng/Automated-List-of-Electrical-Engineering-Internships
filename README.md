@@ -8,7 +8,7 @@
 
 ### 425 open roles (293 listed below) · 28 new this week
 
-4,811 employers tracked · data as of Dec 06, 2026 at 15:19 UTC
+4,811 employers tracked · data as of Dec 06, 2026 at 15:49 UTC
 
 _319 have a cycle the employer stated · 106 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -304,7 +304,7 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Company | Role | Apply | Location | Skills | Posted |
 |---|---|---|---|---|---|
 | Neogen | Software or Firmware Engineer Intern 🆕 | [Apply](https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Oakdale-MN/Software-or-Firmware-Engineer-Intern_REQ-11064) | Oakdale, MN | Python, C++ | Dec 04, 2026 |
-| IMEG ✓ | Electrical Engineering Co-Op / Atlanta, GA 🛂 🆕 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Atlanta-GA/Electrical-Engineering-Co-Op---Atlanta--GA_R-17073-1) | Atlanta, GA | No skills listed | Dec 04, 2026 |
+| IMEG ✓ | Electrical Engineering Co-Op / Atlanta, GA 🛂 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Atlanta-GA/Electrical-Engineering-Co-Op---Atlanta--GA_R-17073-1) | Atlanta, GA | No skills listed | Dec 04, 2026 |
 | Dairyland Power Cooperative | Intern, Electrical Engineering (On-Site - La Crosse, WI) | [Apply](https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Electrical-Engineering--On-Site---La-Crosse--WI-_JR101129) | La Crosse, Wisconsin | No skills listed | Dec 04, 2026 |
 | National Laboratory of the Rockies | Graduate (Year-Round) Intern – Modeling, Real-Time Simulation and Hardware in the Loop (HIL) Testing of Distribution Systems | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate--Year-Round--Intern---Modeling--Real-Time-Simulation-and-Hardware-in-the-Loop--HIL--Testing-of-Distribution-Systems_R14676) | Golden, CO | No skills listed | Dec 03, 2026 |
 | Metron | Technical Summer Internship - Electrical Engineering & Applied Computing | [Apply](https://job-boards.greenhouse.io/metron/jobs/5316213007) | Portland, OR | Python, C++, C# | Dec 03, 2026 |
@@ -434,7 +434,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,125 of 5,108 registered boards returned successfully across 14 ATS platforms (65% of boards attempted, 61% of the full registry) · completed in 1129.5s · 116 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 3,131 of 5,108 registered boards returned successfully across 14 ATS platforms (65% of boards attempted, 61% of the full registry) · completed in 1143.8s · 117 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 
