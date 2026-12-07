@@ -8,7 +8,7 @@
 
 ### 420 open roles (290 listed below) · 28 new this week
 
-4,811 employers tracked · data as of Dec 07, 2026 at 06:49 UTC
+4,811 employers tracked · data as of Dec 07, 2026 at 07:19 UTC
 
 _319 have a cycle the employer stated · 101 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -314,7 +314,7 @@ These postings never name a cycle — not in the title, not in the posting text 
 | General Dynamics Mission Systems | Electrical Engineering Intern 🇺🇸 | [Apply](https://careers-gdms.icims.com/jobs/85860/electrical-engineering-intern/job?in_iframe=1) | Florham Park, NJ, US | No skills listed | Dec 02, 2026 |
 | Emerson Electric | Hardware Engineering Intern - Digital 🛂 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008993) | Austin, TX, United States | Verilog | Dec 02, 2026 |
 | Intuitive Surgical ✓ | Embedded Software Engineering Intern | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668489) | Sunnyvale, CA, United States | Python, C++, Linux | Dec 02, 2026 |
-| Tranetechn​ologies | Electronics Technician Intern 🆕 | [Apply](https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/La-Crosse-Wisconsin/Electronics-Technician-Intern_JR-18168) | La Crosse, Wisconsin | No skills listed | Dec 01, 2026 |
+| Tranetechn​ologies | Electronics Technician Intern | [Apply](https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/La-Crosse-Wisconsin/Electronics-Technician-Intern_JR-18168) | La Crosse, Wisconsin | No skills listed | Dec 01, 2026 |
 | Rocket Lab | RF Design Intern 🇺🇸 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8217182003) | Long Beach, CA | No skills listed | Dec 01, 2026 |
 | General Dynamics Mission Systems | Electrical Design Intern Engineer -Hardware 🇺🇸 | [Apply](https://careers-gdms.icims.com/jobs/82923/electrical-design-intern-engineer--hardware/job?in_iframe=1) | Pittsfield, MA, US | No skills listed | Nov 28, 2026 |
 | Neuralink | Electrical Test Engineer Intern | [Apply](https://boards.greenhouse.io/neuralink/jobs/8197808003?gh_jid=8197808003) | South San Francisco +2 more | Python, C++, Rust | Nov 24, 2026 |
@@ -323,7 +323,7 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Rockwell Automation ✓ | Intern, Mechatronics & Electromag​netics 🛂 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/Intern--Mechatronics---Electromagnetics_R26-8372-1) | Mequon, Wisconsin, United States | MATLAB | Nov 23, 2026 |
 | Legrand | Electrical Engineering Intern | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1948) | Canonsburg, PA, United States | No skills listed | Nov 23, 2026 |
 | Samsung | Intern, Serdes Analog Design Engineer | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8197312003) | San Jose, California, United States | Python, MATLAB, Verilog | Nov 19, 2026 |
-| Tranetechn​ologies | Electrical Engineering Intern 🆕 | [Apply](https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Minneapolis-Minnesota/Electrical-Engineering-Intern_JR-20044) | Minneapolis, Minnesota | No skills listed | Nov 18, 2026 |
+| Tranetechn​ologies | Electrical Engineering Intern | [Apply](https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Minneapolis-Minnesota/Electrical-Engineering-Intern_JR-20044) | Minneapolis, Minnesota | No skills listed | Nov 18, 2026 |
 | First Quality | Controls Engineer Intern | [Apply](https://firstquality.wd5.myworkdayjobs.com/firstquality/job/US-PA-Lock-Haven/Controls-Engineer-Intern_R12278) | US PA Lock Haven | No skills listed | Nov 18, 2026 |
 | Samsung | Intern, SSD Firmware Engineer | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003) | San Jose, California, United States | Python, C++, JavaScript | Nov 18, 2026 |
 | Texas Instruments ✓ | Analog IC Design (AI/ML) Engineering Intern | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020319) | Dallas, TX, United States | Python, PyTorch, TensorFlow, scikit-learn | Nov 17, 2026 |
@@ -431,7 +431,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,151 of 5,108 registered boards returned successfully across 14 ATS platforms (66% of boards attempted, 61% of the full registry) · completed in 1129.6s · 117 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 3,160 of 5,108 registered boards returned successfully across 14 ATS platforms (66% of boards attempted, 61% of the full registry) · completed in 1133.4s · 118 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 
