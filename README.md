@@ -8,7 +8,7 @@
 
 ### 424 open roles (295 listed below) · 36 new this week
 
-4,811 employers tracked · data as of Dec 08, 2026 at 06:49 UTC
+4,811 employers tracked · data as of Dec 08, 2026 at 07:19 UTC
 
 _325 have a cycle the employer stated · 99 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -98,7 +98,7 @@ If it helps you, a star means a lot and tells me to keep going.
 | Nexus Engineering Group | Instrument​ation & Controls Engineer Intern or Co-Op (Summer 2027) 🆕 | [Apply](https://jobs.lever.co/nexuse-group/b2fc5b75-f77e-4001-afcb-82369aebde6d) | Maumee, OH | No skills listed | Dec 07, 2026 |
 | Rockwell Automation ✓ | Co-op, Embedded Software Engineer (Jun - Dec 2027) 🛂 🆕 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/United-States-of-America-Mayfield-Heights/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473) | United States of America Mayfield Heigh… | Python, C++ | Dec 06, 2026 |
 | Crusoe | Digital Design Intern | [Apply](https://jobs.ashbyhq.com/Crusoe/904d72f0-abf2-4c83-9819-8deb52f9c8a8) | San Francisco, CA - US | No skills listed | Dec 04, 2026 |
-| Draper | Electronics/Microelect​ronics Packaging & Manufactur​ing Technician Intern (Summer 2027) 🆕 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/St-Petersburg-FL/Electronics-Microelectronics-Packaging---Manufacturing-Technician-Intern--Summer-2027-_JR002563) | St. Petersburg, FL | No skills listed | Dec 03, 2026 |
+| Draper | Electronics/Microelect​ronics Packaging & Manufactur​ing Technician Intern (Summer 2027) | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/St-Petersburg-FL/Electronics-Microelectronics-Packaging---Manufacturing-Technician-Intern--Summer-2027-_JR002563) | St. Petersburg, FL | No skills listed | Dec 03, 2026 |
 | Dairyland Power Cooperative | Intern, Electrical Engineering (On-Site - La Crosse, WI) | [Apply](https://dairynet.wd1.myworkdayjobs.com/DPCcareers/job/La-Crosse-Wisconsin/Intern--Electrical-Engineering--On-Site---La-Crosse--WI-_JR101129) | La Crosse, Wisconsin | No skills listed | Dec 03, 2026 |
 | Zebra Technologies ✓ | 2027 Summer Internship (US) - Electrical Engineer 🛂 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Electrical-Engineer_JR103658) | Holtsville, New York | No skills listed | Dec 03, 2026 |
 | Marvell | Hardware & Design Verification Intern, BS - Summer 2027 | [Apply](https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865) | Santa Clara, CA | No skills listed | Dec 03, 2026 |
@@ -430,7 +430,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,145 of 5,108 registered boards returned successfully across 14 ATS platforms (65% of boards attempted, 61% of the full registry) · completed in 1150.9s · 117 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 3,179 of 5,108 registered boards returned successfully across 14 ATS platforms (66% of boards attempted, 62% of the full registry) · completed in 1166.6s · 118 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 
