@@ -8,7 +8,7 @@
 
 ### 430 open roles (299 listed below) · 35 new this week
 
-4,811 employers tracked · data as of Dec 09, 2026 at 21:49 UTC
+4,811 employers tracked · data as of Dec 09, 2026 at 22:20 UTC
 
 _326 have a cycle the employer stated · 104 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -312,7 +312,7 @@ These postings never name a cycle — not in the title, not in the posting text 
 | AECOM | Electrical Intern 🇺🇸 🆕 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166070590) | Houston, TX, United States (Hybrid) | No skills listed | Dec 08, 2026 |
 | AECOM | Electrical Intern 🇺🇸 🆕 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166070809) | Dallas, TX, United States (Hybrid) | No skills listed | Dec 08, 2026 |
 | HRL Laboratories | GNC Embedded Software Engineer Co-Op/Intern 🆕 | [Apply](https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4) | Malibu, CA | Python, C++, Rust, Git | Dec 08, 2026 |
-| Renesas Electronics | Analog Design Intern 🆕 | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000165841319) | Duluth, GEORGIA, United States | No skills listed | Dec 07, 2026 |
+| Renesas Electronics | Analog Design Intern | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000165841319) | Duluth, GEORGIA, United States | No skills listed | Dec 07, 2026 |
 | Bosch ✓ | AI for Embedded System Intern | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165828909) | Pittsburgh, PA, United States | Python, C++, LLMs | Dec 07, 2026 |
 | Neogen | Software or Firmware Engineer Intern | [Apply](https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Oakdale-MN/Software-or-Firmware-Engineer-Intern_REQ-11064) | Oakdale, MN | Python, C++ | Dec 04, 2026 |
 | IMEG ✓ | Electrical Engineering Co-Op / Atlanta, GA 🛂 | [Apply](https://wd1.myworkdaysite.com/recruiting/imeg/Imeg_Careers/job/Atlanta-GA/Electrical-Engineering-Co-Op---Atlanta--GA_R-17073-1) | Atlanta, GA | No skills listed | Dec 04, 2026 |
@@ -438,7 +438,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,112 of 5,108 registered boards returned successfully across 14 ATS platforms (65% of boards attempted, 60% of the full registry) · completed in 1119.5s · 115 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 3,252 of 5,108 registered boards returned successfully across 14 ATS platforms (68% of boards attempted, 63% of the full registry) · completed in 1210.3s · 134 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 
