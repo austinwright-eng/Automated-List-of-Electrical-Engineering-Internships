@@ -8,7 +8,7 @@
 
 ### 428 open roles (297 listed below) · 35 new this week
 
-4,811 employers tracked · data as of Dec 09, 2026 at 18:19 UTC
+4,811 employers tracked · data as of Dec 09, 2026 at 18:49 UTC
 
 _324 have a cycle the employer stated · 104 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -95,7 +95,7 @@ If it helps you, a star means a lot and tells me to keep going.
 | Zebra Technologies ✓ | 2027 Summer Internship (US) - Firmware / Software Engineer 🛂 🆕 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265) | Lincolnshi​re, Illinois | C++ | Dec 07, 2026 |
 | Marvell | RTL Design Intern, BS - Summer 2027 🆕 | [Apply](https://marvell.wd1.myworkdayjobs.com/marvellcareers2/job/Santa-Clara-CA/RTL-Design-Intern--BS---Summer-2027_2604006-1) | Santa Clara, CA | Verilog | Dec 07, 2026 |
 | Ralliant | Hardware Engineering Intern (Summer 2027) 🆕 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11206) | Beaverton, OR, United States | No skills listed | Dec 07, 2026 |
-| Nokia | Bell Labs Platform & ASIC Research Intern 🆕 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41797) | United States | PyTorch, TensorFlow, CUDA, Verilog | Dec 07, 2026 |
+| Nokia | Bell Labs Platform & ASIC Research Intern | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41797) | United States | PyTorch, TensorFlow, CUDA, Verilog | Dec 07, 2026 |
 | Nexus Engineering Group | Instrument​ation & Controls Engineer Intern or Co-Op (Summer 2027) | [Apply](https://jobs.lever.co/nexuse-group/b2fc5b75-f77e-4001-afcb-82369aebde6d) | Maumee, OH | No skills listed | Dec 07, 2026 |
 | Rockwell Automation ✓ | Co-op, Embedded Software Engineer (Jun - Dec 2027) 🛂 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/United-States-of-America-Mayfield-Heights/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473) | United States of America Mayfield Heigh… | Python, C++ | Dec 06, 2026 |
 | Crusoe | Digital Design Intern | [Apply](https://jobs.ashbyhq.com/Crusoe/904d72f0-abf2-4c83-9819-8deb52f9c8a8) | San Francisco, CA - US | No skills listed | Dec 04, 2026 |
@@ -436,7 +436,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,105 of 5,108 registered boards returned successfully across 14 ATS platforms (65% of boards attempted, 60% of the full registry) · completed in 1159.9s · 117 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 3,118 of 5,108 registered boards returned successfully across 14 ATS platforms (65% of boards attempted, 61% of the full registry) · completed in 1154.0s · 115 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 
