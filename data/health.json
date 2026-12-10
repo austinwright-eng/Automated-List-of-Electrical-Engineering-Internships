@@ -455,8 +455,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/aperaaiinc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/"
   },
   "greenhouse:apolloio": {
-    "consecutive_failures": 7,
-    "last_attempt_at": "2026-12-07T11:19:38Z",
+    "consecutive_failures": 8,
+    "last_attempt_at": "2026-12-10T11:49:47Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/apolloio/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/40"
   },
   "greenhouse:appliedintuition": {
@@ -1094,6 +1094,11 @@
     "last_attempt_at": "2026-12-08T19:49:48Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/xpansiv?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
+  "oracle:ehzq.fa.us2.oraclecloud.com:cx_1": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-10T11:49:47Z",
+    "last_error": "board deadline exceeded (180s)"
+  },
   "recruitee:1x": {
     "consecutive_failures": 27,
     "last_attempt_at": "2026-12-08T19:49:48Z",
@@ -1173,11 +1178,6 @@
     "consecutive_failures": 14,
     "last_attempt_at": "2026-12-10T03:49:47Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/mila-2/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
-  },
-  "workable:mistywest": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-10T11:20:40Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/mistywest/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
   },
   "workable:mlabs": {
     "consecutive_failures": 3,
