@@ -6,9 +6,9 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/austinwright-eng/Automated-List-of-Electrical-Engineering-Internships/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/austinwright-eng/Automated-List-of-Electrical-Engineering-Internships/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Faustinwright-eng.github.io%2FAutomated-List-of-Electrical-Engineering-Internships%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%2030%20min-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/feed.xml)
 
-### 431 open roles (298 listed below) · 32 new this week
+### 431 open roles (298 listed below) · 31 new this week
 
-4,811 employers tracked · data as of Dec 10, 2026 at 21:49 UTC
+4,811 employers tracked · data as of Dec 10, 2026 at 22:20 UTC
 
 _324 have a cycle the employer stated · 107 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -308,8 +308,8 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Kulicke & Soffa | Intern, Electrical 🆕 | [Apply](https://etyy.fa.ap2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11913) | Fort Washington, PA, United States | No skills listed | Dec 10, 2026 |
 | Bosch ✓ | Scalable Firmware Update Systems Intern 🆕 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166268159) | Pittsburgh, PA, United States | C++ | Dec 09, 2026 |
 | National Laboratory of the Rockies | Graduate Year Round Intern – Data Center Dynamic Modeling and Bulk Power System Impact Assessment 🆕 | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Year-Round-Intern---Data-Center-Dynamic-Modeling-and-Bulk-Power-System-Impact-Assessment_R14678) | Golden, CO | No skills listed | Dec 08, 2026 |
-| AECOM | Electrical Intern 🇺🇸 🆕 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166070590) | Houston, TX, United States (Hybrid) | No skills listed | Dec 08, 2026 |
-| AECOM | Electrical Intern 🇺🇸 🆕 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166070809) | Dallas, TX, United States (Hybrid) | No skills listed | Dec 08, 2026 |
+| AECOM | Electrical Intern 🇺🇸 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166070590) | Houston, TX, United States (Hybrid) | No skills listed | Dec 08, 2026 |
+| AECOM | Electrical Intern 🇺🇸 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166070809) | Dallas, TX, United States (Hybrid) | No skills listed | Dec 08, 2026 |
 | HRL Laboratories | GNC Embedded Software Engineer Co-Op/Intern | [Apply](https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4) | Malibu, CA | Python, C++, Rust, Git | Dec 08, 2026 |
 | Renesas Electronics | Analog Design Intern | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000165841319) | Duluth, GEORGIA, United States | No skills listed | Dec 07, 2026 |
 | Bosch ✓ | AI for Embedded System Intern | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165828909) | Pittsburgh, PA, United States | Python, C++, LLMs | Dec 07, 2026 |
@@ -439,7 +439,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,140 of 5,108 registered boards returned successfully across 14 ATS platforms (65% of boards attempted, 61% of the full registry) · completed in 1137.7s · 118 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 3,118 of 5,108 registered boards returned successfully across 14 ATS platforms (65% of boards attempted, 61% of the full registry) · completed in 1172.3s · 117 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 

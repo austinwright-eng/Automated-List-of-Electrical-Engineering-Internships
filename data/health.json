@@ -70,8 +70,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/context?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   "ashby:cursor": {
-    "consecutive_failures": 8,
-    "last_attempt_at": "2026-12-07T21:49:30Z",
+    "consecutive_failures": 9,
+    "last_attempt_at": "2026-12-10T22:20:05Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "ashby:dosespot": {
@@ -1108,6 +1108,11 @@
     "consecutive_failures": 46,
     "last_attempt_at": "2026-12-08T19:49:48Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/xpansiv?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+  },
+  "oracle:eofd.fa.us6.oraclecloud.com:cx_1001": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-10T22:20:05Z",
+    "last_error": "pagination-stalled"
   },
   "recruitee:1x": {
     "consecutive_failures": 27,
