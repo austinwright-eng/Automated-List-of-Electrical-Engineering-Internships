@@ -859,6 +859,11 @@
     "last_attempt_at": "2026-12-10T17:19:45Z",
     "last_error": "malformed-response"
   },
+  "lever:3pillarglobal": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-10T20:19:38Z",
+    "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/3pillarglobal?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/40"
+  },
   "lever:aifund": {
     "consecutive_failures": 46,
     "last_attempt_at": "2026-12-08T19:49:48Z",
@@ -1119,6 +1124,11 @@
     "last_attempt_at": "2026-12-08T03:19:48Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.rippling.com/platform/api/ats/v1/board/acretrader-jobs/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
+  "rippling:duku-ai": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-10T20:19:38Z",
+    "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.rippling.com/platform/api/ats/v1/board/duku-ai/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
+  },
   "rippling:elevationcapital": {
     "consecutive_failures": 30,
     "last_attempt_at": "2026-12-08T03:19:48Z",
@@ -1260,8 +1270,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/openworks-engineering/jobs'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "workable:optisigns-inc": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-09T19:50:29Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-10T20:19:38Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/optisigns-inc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
   },
   "workable:optitrack": {
