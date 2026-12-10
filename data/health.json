@@ -64,6 +64,11 @@
     "last_attempt_at": "2026-12-08T19:49:48Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/conductorone?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en"
   },
+  "ashby:context": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-10T17:19:45Z",
+    "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/context?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/d"
+  },
   "ashby:cursor": {
     "consecutive_failures": 8,
     "last_attempt_at": "2026-12-07T21:49:30Z",
@@ -575,8 +580,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/designmehair/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Statu"
   },
   "greenhouse:drivewealth": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-10T16:50:04Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-10T17:19:45Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/drivewealth/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
   },
   "greenhouse:dustyrobotics": {
@@ -850,8 +855,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/xai/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "jazzhr:spacedynamicslaboratory": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-09T16:49:28Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-10T17:19:45Z",
     "last_error": "malformed-response"
   },
   "lever:aifund": {
@@ -1183,11 +1188,6 @@
     "consecutive_failures": 14,
     "last_attempt_at": "2026-12-10T03:49:47Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/mila-2/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
-  },
-  "workable:mindex": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-10T16:50:04Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/mindex/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
   },
   "workable:mistywest": {
     "consecutive_failures": 3,
