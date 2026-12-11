@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-11T10:50:00Z",
- "fetched_at": "2026-12-11T10:50:00Z",
- "duration_seconds": 1170.7,
+ "generated_at": "2026-12-11T11:20:06Z",
+ "fetched_at": "2026-12-11T11:20:06Z",
+ "duration_seconds": 1176.2,
  "companies_total": 5108,
  "companies_by_source": {
   "greenhouse": 1130,
@@ -19,27 +19,26 @@
   "jazzhr": 1,
   "icims": 1
  },
- "quarantined": 338,
+ "quarantined": 339,
  "workday_quarantined": 0,
- "fetched_ok": 3137,
- "fetch_errors": 1633,
+ "fetched_ok": 3179,
+ "fetch_errors": 1590,
  "errors_by_source": {
-  "workday": 1632,
-  "workable": 1
+  "workday": 1590
  },
- "fetch_success_rate": 0.658,
- "fetch_success_rate_registry": 0.614,
- "snapshots_complete": 3020,
- "snapshots_partial": 117,
+ "fetch_success_rate": 0.667,
+ "fetch_success_rate_registry": 0.622,
+ "snapshots_complete": 3060,
+ "snapshots_partial": 119,
  "partial_by_reason": {
-  "result-cap": 115,
-  "malformed-response": 2
+  "result-cap": 118,
+  "malformed-response": 1
  },
- "degraded_fetches": 2,
+ "degraded_fetches": 1,
  "roles_matched": 180,
- "dropped_no_year_in_title": 130,
+ "dropped_no_year_in_title": 132,
  "dropped_offcycle_by_text": 35,
- "roles_cycle_inferred": 94,
+ "roles_cycle_inferred": 93,
  "roles_by_source": {
   "amazon": 9,
   "ashby": 17,
@@ -49,18 +48,18 @@
   "oracle": 86,
   "rippling": 2,
   "smartrecruiters": 16,
-  "workday": 211
+  "workday": 210
  },
  "roles_by_cycle": {
   "Summer 2027": 314,
   "Fall 2026": 10,
-  "Not stated": 94
+  "Not stated": 93
  },
  "roles_by_region": {
-  "US": 418
+  "US": 417
  },
  "sponsorship_counts": {
-  "unknown": 297,
+  "unknown": 296,
   "citizens-only": 75,
   "no-sponsorship": 44,
   "offers": 2
@@ -70,7 +69,7 @@
  "enrichment_detail_fetches": 1,
  "purged_this_run": 0,
  "new_this_run": 0,
- "open_total": 418,
+ "open_total": 417,
  "detection_latency": {
   "median_minutes": 44.6,
   "p95_minutes": 51.2,
@@ -83,5 +82,5 @@
   "sample_size": 141
  },
  "role_scope": "ee",
- "rendered_at": "2026-12-11T10:50:00Z"
+ "rendered_at": "2026-12-11T11:20:06Z"
 }
