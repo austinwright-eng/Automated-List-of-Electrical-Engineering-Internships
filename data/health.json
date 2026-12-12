@@ -35,8 +35,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/brightstar-ai?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/e"
   },
   "ashby:browserbase": {
-    "consecutive_failures": 13,
-    "last_attempt_at": "2026-12-09T07:49:55Z",
+    "consecutive_failures": 14,
+    "last_attempt_at": "2026-12-12T08:16:43Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/browserbase?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-"
   },
   "ashby:candidate": {
@@ -1114,16 +1114,6 @@
     "last_attempt_at": "2026-12-11T20:20:13Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/xpansiv?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
-  "oracle:eeho.fa.us2.oraclecloud.com:cx_1": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-12T07:44:48Z",
-    "last_error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.second"
-  },
-  "oracle:eeho.fa.us2.oraclecloud.com:cx_45001": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-12T07:44:48Z",
-    "last_error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.second"
-  },
   "recruitee:1x": {
     "consecutive_failures": 28,
     "last_attempt_at": "2026-12-11T20:20:13Z",
@@ -1203,11 +1193,6 @@
     "consecutive_failures": 14,
     "last_attempt_at": "2026-12-10T03:49:47Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/mila-2/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
-  },
-  "workable:mistywest": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-11T07:48:59Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/mistywest/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
   },
   "workable:mlabs": {
     "consecutive_failures": 3,
