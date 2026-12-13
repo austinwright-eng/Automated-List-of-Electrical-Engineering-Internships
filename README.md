@@ -8,7 +8,7 @@
 
 ### 415 open roles (283 listed below) · 28 new this week
 
-4,811 employers tracked · data as of Dec 13, 2026 at 21:49 UTC
+4,811 employers tracked · data as of Dec 13, 2026 at 22:19 UTC
 
 _323 have a cycle the employer stated · 92 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -309,7 +309,7 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Nokia | Optical Sensing Hardware Dev Co-Op | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217) | United States | Python, Linux | Dec 11, 2026 |
 | Nokia | Photonic Integrated Circuits Test Coop | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42065) | United States | Python | Dec 10, 2026 |
 | Kulicke & Soffa | Intern, Electrical | [Apply](https://etyy.fa.ap2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11913) | Fort Washington, PA, United States | No skills listed | Dec 10, 2026 |
-| Imerys | Electrical Engineering Intern 🆕 | [Apply](https://imerys.wd3.myworkdayjobs.com/imerys-careers/job/Marble-Hill-Georgia-USA/Electrical-Engineering-Intern_REQ-12360) | Marble Hill, Georgia, USA | No skills listed | Dec 09, 2026 |
+| Imerys | Electrical Engineering Intern | [Apply](https://imerys.wd3.myworkdayjobs.com/imerys-careers/job/Marble-Hill-Georgia-USA/Electrical-Engineering-Intern_REQ-12360) | Marble Hill, Georgia, USA | No skills listed | Dec 09, 2026 |
 | Bosch ✓ | Scalable Firmware Update Systems Intern | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166268159) | Pittsburgh, PA, United States | C++ | Dec 09, 2026 |
 | National Laboratory of the Rockies | Graduate Year Round Intern – Data Center Dynamic Modeling and Bulk Power System Impact Assessment | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Year-Round-Intern---Data-Center-Dynamic-Modeling-and-Bulk-Power-System-Impact-Assessment_R14678) | Golden, CO | No skills listed | Dec 08, 2026 |
 | AECOM | Electrical Intern 🇺🇸 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166070590) | Houston, TX, United States (Hybrid) | No skills listed | Dec 08, 2026 |
@@ -427,7 +427,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,171 of 5,108 registered boards returned successfully across 14 ATS platforms (66% of boards attempted, 62% of the full registry) · completed in 1143.5s · 119 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 3,133 of 5,108 registered boards returned successfully across 14 ATS platforms (65% of boards attempted, 61% of the full registry) · completed in 1141.7s · 115 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 
