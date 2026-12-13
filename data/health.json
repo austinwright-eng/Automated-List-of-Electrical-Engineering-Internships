@@ -215,8 +215,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/levels?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "ashby:limble": {
-    "consecutive_failures": 8,
-    "last_attempt_at": "2026-12-10T05:20:03Z",
+    "consecutive_failures": 9,
+    "last_attempt_at": "2026-12-13T05:49:05Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/limble?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "ashby:lindy": {
@@ -705,8 +705,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/mqreferrals/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
   },
   "greenhouse:oldmissioncapital": {
-    "consecutive_failures": 22,
-    "last_attempt_at": "2026-12-10T05:20:03Z",
+    "consecutive_failures": 23,
+    "last_attempt_at": "2026-12-13T05:49:05Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/oldmissioncapital/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
   },
   "greenhouse:omguk": {
@@ -1114,40 +1114,55 @@
     "last_attempt_at": "2026-12-11T20:20:13Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/xpansiv?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
-  "oracle:eedu.fa.em3.oraclecloud.com:cx_1003": {
+  "oracle:ebcs.fa.em2.oraclecloud.com:cx_1": {
     "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-13T05:20:08Z",
-    "last_error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://eedu.fa.em3.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.second"
+    "last_attempt_at": "2026-12-13T05:49:05Z",
+    "last_error": "HTTPStatusError: Redirect response '302 Moved Temporarily' for url 'https://ebcs.fa.em2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.sec"
   },
-  "oracle:fa-errt-saasfaprod1.fa.ocs.oraclecloud.com:cx_2001": {
+  "oracle:edxn.fa.us2.oraclecloud.com:cx_5001": {
     "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-13T05:20:08Z",
-    "last_error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisi"
+    "last_attempt_at": "2026-12-13T05:49:05Z",
+    "last_error": "HTTPStatusError: Redirect response '302 Moved Temporarily' for url 'https://edxn.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.sec"
   },
-  "oracle:fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com:cx_1": {
+  "oracle:elvp.fa.us2.oraclecloud.com:cx_1001": {
     "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-13T05:20:08Z",
-    "last_error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisi"
+    "last_attempt_at": "2026-12-13T05:49:05Z",
+    "last_error": "HTTPStatusError: Redirect response '302 Moved Temporarily' for url 'https://elvp.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.sec"
+  },
+  "oracle:epyc.fa.us2.oraclecloud.com:cx_1001": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-13T05:49:05Z",
+    "last_error": "HTTPStatusError: Redirect response '302 Moved Temporarily' for url 'https://epyc.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.sec"
   },
   "oracle:fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com:cx_1": {
     "consecutive_failures": 3,
     "last_attempt_at": "2026-12-13T04:19:18Z",
     "last_error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisi"
   },
-  "oracle:fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com:cx_1": {
+  "oracle:fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com:cx_1": {
     "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-13T05:20:08Z",
-    "last_error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisi"
+    "last_attempt_at": "2026-12-13T05:49:05Z",
+    "last_error": "HTTPStatusError: Redirect response '302 Moved Temporarily' for url 'https://fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requ"
   },
-  "oracle:hccz.fa.em3.oraclecloud.com:cx_2": {
+  "oracle:fa-ewca-saasfaprod1.fa.ocs.oraclecloud.com:cx_1": {
     "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-13T05:20:08Z",
-    "last_error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://hccz.fa.em3.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.second"
+    "last_attempt_at": "2026-12-13T05:49:05Z",
+    "last_error": "HTTPStatusError: Redirect response '302 Moved Temporarily' for url 'https://fa-ewca-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requ"
   },
-  "oracle:hcmn.fa.ap1.oraclecloud.com:cx_1001": {
+  "oracle:fa-ewub-saasfaprod1.fa.ocs.oraclecloud.com:cx_26": {
     "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-13T05:20:08Z",
-    "last_error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://hcmn.fa.ap1.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.second"
+    "last_attempt_at": "2026-12-13T05:49:05Z",
+    "last_error": "HTTPStatusError: Redirect response '302 Moved Temporarily' for url 'https://fa-ewub-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requ"
+  },
+  "oracle:hcqq.fa.us2.oraclecloud.com:cx_5004": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-13T05:49:05Z",
+    "last_error": "HTTPStatusError: Redirect response '302 Moved Temporarily' for url 'https://hcqq.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.sec"
+  },
+  "oracle:hdid.fa.us2.oraclecloud.com:cx_1": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-13T05:49:05Z",
+    "last_error": "HTTPStatusError: Redirect response '302 Moved Temporarily' for url 'https://hdid.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.sec"
   },
   "recruitee:1x": {
     "consecutive_failures": 28,
@@ -1425,8 +1440,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/rmf-engineering-inc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs"
   },
   "workable:rokt": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-13T05:20:08Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-13T05:49:05Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/rokt/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Statu"
   },
   "workable:rovex-technologies-corporation": {
