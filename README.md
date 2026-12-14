@@ -6,11 +6,11 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/austinwright-eng/Automated-List-of-Electrical-Engineering-Internships/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/austinwright-eng/Automated-List-of-Electrical-Engineering-Internships/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Faustinwright-eng.github.io%2FAutomated-List-of-Electrical-Engineering-Internships%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%2030%20min-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/feed.xml)
 
-### 414 open roles (282 listed below) · 28 new this week
+### 408 open roles (281 listed below) · 28 new this week
 
-4,811 employers tracked · data as of Dec 13, 2026 at 23:49 UTC
+4,811 employers tracked · data as of Dec 14, 2026 at 00:20 UTC
 
-_323 have a cycle the employer stated · 91 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
+_323 have a cycle the employer stated · 85 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
 **[🖥️ Live dashboard](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/)** · **[📡 RSS](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/feed.xml)** · **[⚙️ JSON API](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/api/jobs.json)**
 
@@ -297,24 +297,24 @@ If it helps you, a star means a lot and tells me to keep going.
 | Amazon ✓ | Robotics - Hardware Development Engineer Intern/Co-op - 2026 (Robotics, Mechanical, Electrical, Hardware Test, Reliability, Failure Analysis, Operations, and more) | [Apply](https://www.amazon.jobs/en/jobs/3145033/robotics-hardware-development-engineer-intern-co-op-2026-robotics-mechanical-electrical-hardware-test-reliability-failure-analysis-operations-and-more) | Westboro, Massachuse​tts, USA | No skills listed | Dec 17, 2025 |
 | Nightwing Intelligence Solutions | RF Engineering Intern - 2026 | [Apply](https://nwis.wd12.myworkdayjobs.com/NW/job/Sterling-VA/RF-Engineering-Intern---2026_JR101095) | Sterling, VA | No skills listed | Dec 12, 2025 |
 
-## Recently posted — cycle not stated  (72 roles)
+## Recently posted — cycle not stated  (69 roles)
 
 These postings never name a cycle — not in the title, not in the posting text — so neither do we. They're recent internships (posted within the last few weeks), often exactly the early drops worth applying to first; we just can't tell you which cycle they're for, and we'd rather say so than guess. The moment a posting's own text states a cycle, the role moves up into that section automatically.
 
 | Company | Role | Apply | Location | Skills | Posted |
 |---|---|---|---|---|---|
-| Base Power | Electrical Engineering Intern 🆕 | [Apply](https://jobs.ashbyhq.com/base-power/5b89ac7c-732a-460a-bf28-ed729ee057af) | San Carlos, CA | No skills listed | Dec 11, 2026 |
-| Base Power | Hardware Engineering Intern 🆕 | [Apply](https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4) | San Carlos, CA | No skills listed | Dec 11, 2026 |
+| Base Power | Electrical Engineering Intern | [Apply](https://jobs.ashbyhq.com/base-power/5b89ac7c-732a-460a-bf28-ed729ee057af) | San Carlos, CA | No skills listed | Dec 11, 2026 |
+| Base Power | Hardware Engineering Intern | [Apply](https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4) | San Carlos, CA | No skills listed | Dec 11, 2026 |
 | Redwood Materials | Power Systems Intern | [Apply](https://boards.greenhouse.io/redwoodmaterials/jobs/6285969004?gh_jid=6285969004) | San Francisco, California, United States | Python, C++, MATLAB | Dec 11, 2026 |
 | Nokia | Optical Sensing Hardware Dev Co-Op | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217) | United States | Python, Linux | Dec 11, 2026 |
 | Nokia | Photonic Integrated Circuits Test Coop | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42065) | United States | Python | Dec 10, 2026 |
 | Kulicke & Soffa | Intern, Electrical | [Apply](https://etyy.fa.ap2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11913) | Fort Washington, PA, United States | No skills listed | Dec 10, 2026 |
 | Imerys | Electrical Engineering Intern | [Apply](https://imerys.wd3.myworkdayjobs.com/imerys-careers/job/Marble-Hill-Georgia-USA/Electrical-Engineering-Intern_REQ-12360) | Marble Hill, Georgia, USA | No skills listed | Dec 09, 2026 |
 | Bosch ✓ | Scalable Firmware Update Systems Intern | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000166268159) | Pittsburgh, PA, United States | C++ | Dec 09, 2026 |
-| National Laboratory of the Rockies | Graduate Year Round Intern – Data Center Dynamic Modeling and Bulk Power System Impact Assessment | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Year-Round-Intern---Data-Center-Dynamic-Modeling-and-Bulk-Power-System-Impact-Assessment_R14678) | Golden, CO | No skills listed | Dec 08, 2026 |
 | AECOM | Electrical Intern 🇺🇸 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166070590) | Houston, TX, United States (Hybrid) | No skills listed | Dec 08, 2026 |
 | AECOM | Electrical Intern 🇺🇸 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166070809) | Dallas, TX, United States (Hybrid) | No skills listed | Dec 08, 2026 |
 | HRL Laboratories | GNC Embedded Software Engineer - Co-Op | [Apply](https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4) | Malibu, CA | Python, C++, Rust, Git | Dec 08, 2026 |
+| National Laboratory of the Rockies | Graduate Year Round Intern – Data Center Dynamic Modeling and Bulk Power System Impact Assessment | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Year-Round-Intern---Data-Center-Dynamic-Modeling-and-Bulk-Power-System-Impact-Assessment_R14678) | Golden, CO | Python, C++ | Dec 07, 2026 |
 | Bosch ✓ | AI for Embedded System Intern | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165828909) | Pittsburgh, PA, United States | Python, C++, LLMs | Dec 07, 2026 |
 | ZOLL Medical Corporation | Electrical Engineering CO-OP 🆕 | [Apply](https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Pittsburgh-PA/Electrical-Engineering-CO-OP_R21024) | Pittsburgh, PA | No skills listed | Dec 04, 2026 |
 | Neogen | Software or Firmware Engineer Intern | [Apply](https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Oakdale-MN/Software-or-Firmware-Engineer-Intern_REQ-11064) | Oakdale, MN | Python, C++ | Dec 04, 2026 |
@@ -322,7 +322,7 @@ These postings never name a cycle — not in the title, not in the posting text 
 | National Laboratory of the Rockies | Graduate (Year-Round) Intern – Modeling, Real-Time Simulation and Hardware in the Loop (HIL) Testing of Distribution Systems | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate--Year-Round--Intern---Modeling--Real-Time-Simulation-and-Hardware-in-the-Loop--HIL--Testing-of-Distribution-Systems_R14676) | Golden, CO | Python | Dec 03, 2026 |
 | Metron | Technical Summer Internship - Electrical Engineering & Applied Computing | [Apply](https://job-boards.greenhouse.io/metron/jobs/5316213007) | Portland, OR | Python, C++, C# | Dec 03, 2026 |
 | Zachry Group | Intern -Electrical | [Apply](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16675) | Williamsbu​rg, VA, United States | No skills listed | Dec 03, 2026 |
-| National Laboratory of the Rockies | Graduate Intern - Integration and Impact of Large Data Centers on Power Systems | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Integration-and-Impact-of-Large-Data-Centers-on-Power-Systems_R14656) | Golden, CO | No skills listed | Dec 02, 2026 |
+| National Laboratory of the Rockies | Graduate Intern - Integration and Impact of Large Data Centers on Power Systems | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Integration-and-Impact-of-Large-Data-Centers-on-Power-Systems_R14656) | Golden, CO | Python, MATLAB | Dec 02, 2026 |
 | General Dynamics Mission Systems | Electrical Engineering Intern 🇺🇸 | [Apply](https://careers-gdms.icims.com/jobs/85860/electrical-engineering-intern/job?in_iframe=1) | Florham Park, NJ, US | No skills listed | Dec 02, 2026 |
 | Emerson Electric | Hardware Engineering Intern - Digital 🛂 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008993) | Austin, TX, United States | Verilog | Dec 02, 2026 |
 | Intuitive Surgical ✓ | Embedded Software Engineering Intern | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668489) | Sunnyvale, CA, United States | Python, C++, Linux | Dec 02, 2026 |
@@ -358,12 +358,12 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Agiliti | DOD SkillBridge Instrument​ation Surgical Equipment Repair Technician Internship | [Apply](https://agiliti.wd5.myworkdayjobs.com/careers/job/Novi-MI---Lab/DOD-SkillBridge-Instrumentation-Surgical-Equipment-Repair-Technician-Internship_JR33659) | Novi MI - Lab | No skills listed | Nov 09, 2026 |
 | Hewlett Packard Enterprise ✓ | Electrical Hardware Engineer Intern | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Electrical-Hardware-Engineer-Intern_1214992) | Sunnyvale +2 more | Python, HTML/CSS, Linux | Nov 08, 2026 |
 | Fresenius Medical Care | Embedded Software Co-Op | [Apply](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Lawrence-MA-USA/Embedded-Software-Co-Op_R0273960) | Lawrence, MA, USA | No skills listed | Nov 05, 2026 |
+| ASML | Internship -Mechatronics Engineer _(4 openings)_ | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship--Mechatronics-Engineer_J-00356535) [#2](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Mechatronics-Engineer_J-00356543) [#3](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Mechatronics-Engineer_J-00356548) [#4](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Mechatronics-Engineer_J-00356697) | Wilton, CT, USA | Python, MATLAB | Nov 05, 2026 |
 | Hewlett Packard Enterprise ✓ | Electrical Engineering Intern | [Apply](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Mechanical-Engineer-Intern_1213393) | Spring, Texas, United States of America | Python, Java, C++, HTML/CSS | Nov 05, 2026 |
 | Legrand | Firmware Engineering Intern | [Apply](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1809) | Reno, NV, United States | Python, C++, TypeScript, Linux | Nov 05, 2026 |
 | Rockwell Automation ✓ | Intern, Electrical Engineering 🛂 | [Apply](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Chelmsford-Massachusetts-United-States/Intern--Electrical-Engineering_R26-8341) | Chelmsford, Massachuse​tts, United States | No skills listed | Nov 04, 2026 |
 | ASML | CoOp - Electrical Engineer (Internship) | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/CoOp---Electrical-Engineer--Internship-_J-00356208) | Wilton, CT, USA | Python, MATLAB | Nov 02, 2026 |
 | ASML | Coop - Mechatronics Engineer (Internship) | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Coop---Mechatronics-Engineer--Internship-_J-00356203) | Wilton, CT, USA | MATLAB, Git | Nov 02, 2026 |
-| ASML | Internship - Electrical Engineer _(2 openings)_ | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electrical-Engineer_J-00356457) [#2](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electrical-Engineer_J-00355801) | Wilton, CT, USA | Python, MATLAB | Nov 02, 2026 |
 | KION Group | Controls Engineering Intern/Co-Op | [Apply](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Controls-Engineering-Intern-Co-Op_JR-0094002-1) | Grand Rapids, MI, United States | No skills listed | Nov 02, 2026 |
 | Valmont | Embedded Systems Engineering Intern | [Apply](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Valley-NE/Embedded-Systems-Engineering-Intern_R29223) | Valley NE | C++, Linux, Git | Nov 02, 2026 |
 | Micron Technology ✓ | Intern - YE-Electrical Failure Analysis Engineer | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/Intern---YE-Electrical-Failure-Analysis-Engineer_JR114538) | Boise, ID - ID1 | Python, SQL, LLMs, Tableau | Nov 02, 2026 |
@@ -371,10 +371,7 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Draper | Integrated Circuits Intern 🇺🇸 | [Apply](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Integrated-Circuits-Intern_JR002783) | Cambridge, MA | Python, MATLAB, Verilog | Nov 02, 2026 |
 | Sierra Nevada Corporation | Firmware Engineering Intern 🇺🇸 | [Apply](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Folsom-CA/Firmware-Engineering-Intern_R0031219) | Folsom, CA | MATLAB | Oct 30, 2026 |
 | Nokia | Silicon Photonics Packaging Engineer Co-op | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/40848) | United States | No skills listed | Oct 30, 2026 |
-| Global​Foundries | Digital Design Backend Engineering Intern, 3D and AI Flows | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Digital-Design-Backend-Engineering-Intern--3D-and-AI-Flows_JR-2604355) | USA - California - Santa Clara | Python, SQL, Pandas | Oct 29, 2026 |
-| Johnson Controls ✓ | HVAC Controls Systems Intern | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Glendale-Wisconsin-United-States-of-America/HVAC-Controls-Systems-Intern_WD30282521-1) | Glendale-Wisconsin-United States of Ame… | No skills listed | Oct 29, 2026 |
-| AECOM | Electrical Engineering Intern | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000158577089) | Roanoke, VA, United States (Hybrid) | No skills listed | Oct 29, 2026 |
-| Base Power | Power Systems Engineering Intern | [Apply](https://jobs.ashbyhq.com/base-power/8397f115-7806-4911-a12b-6231852c3443) | Austin, TX | Python, Pandas | Oct 29, 2026 |
+| Base Power | Embedded Software Engineering Intern | [Apply](https://jobs.ashbyhq.com/base-power/a8ee9a66-e90b-42c2-a4a2-28d997c3e8c7) | Austin, TX | C++, Linux | Sep 14, 2026 |
 
 <details>
 <summary><strong>Recently closed</strong> — 25 roles that left the list in the last 14 days</summary>
@@ -426,7 +423,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,170 of 5,108 registered boards returned successfully across 14 ATS platforms (66% of boards attempted, 62% of the full registry) · completed in 1118.9s · 119 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 3,177 of 5,108 registered boards returned successfully across 14 ATS platforms (66% of boards attempted, 62% of the full registry) · completed in 1184.8s · 120 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 
