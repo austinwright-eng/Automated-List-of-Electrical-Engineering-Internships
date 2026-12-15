@@ -8,7 +8,7 @@
 
 ### 409 open roles (281 listed below) · 28 new this week
 
-4,811 employers tracked · data as of Dec 15, 2026 at 04:49 UTC
+4,811 employers tracked · data as of Dec 15, 2026 at 05:20 UTC
 
 _327 have a cycle the employer stated · 82 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -91,8 +91,8 @@ If it helps you, a star means a lot and tells me to keep going.
 | Company | Role | Apply | Location | Skills | Posted |
 |---|---|---|---|---|---|
 | Infleqtion | Summer 2027 Embedded Systems Intern - Time-Sensitive Networks 🆕 | [Apply](https://apply.workable.com/coldquanta/j/08C5925B21/) | Louisville +8 more | Python, C++, Rust, Linux | Dec 15, 2026 |
-| Infleqtion | Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC 🆕 | [Apply](https://apply.workable.com/coldquanta/j/588EF5FDD7/) | Louisville +8 more | Python | Dec 15, 2026 |
 | Infleqtion | Summer 2027 Embedded Systems Intern - Distributed Online Decoders 🆕 | [Apply](https://apply.workable.com/coldquanta/j/27D1E1EC6A/) | Louisville +8 more | Python, C++, Rust | Dec 15, 2026 |
+| Infleqtion | Summer 2027 Embedded Systems Intern - Hardware Acceleration for QEC 🆕 | [Apply](https://apply.workable.com/coldquanta/j/588EF5FDD7/) | Louisville +8 more | Python | Dec 15, 2026 |
 | Amazon ✓ | Cloud Hardware Development Engineer Intern (Mechanical/Thermal), Annapurna Labs - 2027 🆕 | [Apply](https://www.amazon.jobs/en/jobs/10628679/cloud-hardware-development-engineer-intern-mechanical-thermal-annapurna-labs-2027) | Austin, Texas, USA | Python, MATLAB, AWS | Dec 14, 2026 |
 | Skydio ✓ | Wireless Software Engineer Intern - Summer 2027 🆕 | [Apply](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639) | San Mateo, California, United States | Python, C++, SQL | Dec 14, 2026 |
 | AECOM | Electrical Engineering Intern 🆕 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166991679) | Chicago, IL, United States (Hybrid) | No skills listed | Dec 14, 2026 |
@@ -423,7 +423,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,067 of 5,108 registered boards returned successfully across 14 ATS platforms (65% of boards attempted, 60% of the full registry) · completed in 1148.1s · 116 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 2,899 of 5,108 registered boards returned successfully across 14 ATS platforms (61% of boards attempted, 56% of the full registry) · completed in 1154.9s · 108 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 
