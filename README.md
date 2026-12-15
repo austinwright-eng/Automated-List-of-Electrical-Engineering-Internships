@@ -6,11 +6,11 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/austinwright-eng/Automated-List-of-Electrical-Engineering-Internships/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/austinwright-eng/Automated-List-of-Electrical-Engineering-Internships/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Faustinwright-eng.github.io%2FAutomated-List-of-Electrical-Engineering-Internships%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%2030%20min-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/feed.xml)
 
-### 408 open roles (281 listed below) · 30 new this week
+### 409 open roles (281 listed below) · 29 new this week
 
-4,811 employers tracked · data as of Dec 15, 2026 at 21:49 UTC
+4,811 employers tracked · data as of Dec 15, 2026 at 22:19 UTC
 
-_326 have a cycle the employer stated · 82 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
+_326 have a cycle the employer stated · 83 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
 **[🖥️ Live dashboard](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/)** · **[📡 RSS](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/feed.xml)** · **[⚙️ JSON API](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/api/jobs.json)**
 
@@ -306,6 +306,7 @@ These postings never name a cycle — not in the title, not in the posting text 
 
 | Company | Role | Apply | Location | Skills | Posted |
 |---|---|---|---|---|---|
+| National Laboratory of the Rockies | Graduate Year Round Intern  - Agentic SI for Power System EMT Modeling and Simulations 🆕 | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Year-Round-Intern----Agentic-SI-for-Power-System-EMT-Modeling-and-Simulations_R14674) | Golden, CO | No skills listed | Dec 15, 2026 |
 | Tranetechn​ologies | Controls Engineer Co-op 🆕 | [Apply](https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Grand-Rapids-Michigan/Controls-Engineer-Co-op_JR-21542) | Grand Rapids, Michigan | No skills listed | Dec 15, 2026 |
 | Base Power | Electrical Engineering Intern | [Apply](https://jobs.ashbyhq.com/base-power/5b89ac7c-732a-460a-bf28-ed729ee057af) | San Carlos, CA | No skills listed | Dec 11, 2026 |
 | Base Power | Hardware Engineering Intern | [Apply](https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4) | San Carlos, CA | No skills listed | Dec 11, 2026 |
@@ -327,7 +328,6 @@ These postings never name a cycle — not in the title, not in the posting text 
 | National Laboratory of the Rockies | Graduate (Year-Round) Intern – Modeling, Real-Time Simulation and Hardware in the Loop (HIL) Testing of Distribution Systems | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate--Year-Round--Intern---Modeling--Real-Time-Simulation-and-Hardware-in-the-Loop--HIL--Testing-of-Distribution-Systems_R14676) | Golden, CO | Python | Dec 03, 2026 |
 | Metron | Technical Summer Internship - Electrical Engineering & Applied Computing | [Apply](https://job-boards.greenhouse.io/metron/jobs/5316213007) | Portland, OR | Python, C++, C# | Dec 03, 2026 |
 | Zachry Group | Intern -Electrical | [Apply](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16675) | Williamsbu​rg, VA, United States | No skills listed | Dec 03, 2026 |
-| National Laboratory of the Rockies | Graduate Intern - Integration and Impact of Large Data Centers on Power Systems | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern---Integration-and-Impact-of-Large-Data-Centers-on-Power-Systems_R14656) | Golden, CO | Python, MATLAB | Dec 02, 2026 |
 | General Dynamics Mission Systems | Electrical Engineering Intern 🇺🇸 | [Apply](https://careers-gdms.icims.com/jobs/85860/electrical-engineering-intern/job?in_iframe=1) | Florham Park, NJ, US | No skills listed | Dec 02, 2026 |
 | Emerson Electric | Hardware Engineering Intern - Digital 🛂 | [Apply](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008993) | Austin, TX, United States | Verilog | Dec 02, 2026 |
 | Tranetechn​ologies | Electronics Technician Intern | [Apply](https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/La-Crosse-Wisconsin/Electronics-Technician-Intern_JR-18168) | La Crosse, Wisconsin | No skills listed | Dec 01, 2026 |
@@ -425,7 +425,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 2,973 of 5,108 registered boards returned successfully across 14 ATS platforms (62% of boards attempted, 58% of the full registry) · completed in 1153.5s · 112 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 3,035 of 5,108 registered boards returned successfully across 14 ATS platforms (64% of boards attempted, 59% of the full registry) · completed in 1150.4s · 114 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 
