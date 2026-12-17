@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-17T19:19:49Z",
- "fetched_at": "2026-12-17T19:19:49Z",
- "duration_seconds": 1158.1,
+ "generated_at": "2026-12-17T19:50:02Z",
+ "fetched_at": "2026-12-17T19:50:02Z",
+ "duration_seconds": 1177.8,
  "companies_total": 5108,
  "companies_by_source": {
   "greenhouse": 1130,
@@ -19,29 +19,31 @@
   "jazzhr": 1,
   "icims": 1
  },
- "quarantined": 346,
+ "quarantined": 345,
  "workday_quarantined": 0,
- "fetched_ok": 3148,
- "fetch_errors": 1614,
+ "fetched_ok": 3086,
+ "fetch_errors": 1677,
  "errors_by_source": {
-  "workday": 1613,
-  "ashby": 1
+  "workday": 1640,
+  "workable": 1,
+  "ashby": 1,
+  "greenhouse": 35
  },
- "fetch_success_rate": 0.661,
- "fetch_success_rate_registry": 0.616,
- "snapshots_complete": 3034,
- "snapshots_partial": 114,
+ "fetch_success_rate": 0.648,
+ "fetch_success_rate_registry": 0.604,
+ "snapshots_complete": 2970,
+ "snapshots_partial": 116,
  "partial_by_reason": {
-  "result-cap": 108,
-  "malformed-response": 6
+  "result-cap": 111,
+  "malformed-response": 5
  },
- "degraded_fetches": 6,
+ "degraded_fetches": 5,
  "roles_matched": 160,
- "dropped_no_year_in_title": 116,
+ "dropped_no_year_in_title": 114,
  "dropped_offcycle_by_text": 33,
  "roles_cycle_inferred": 88,
  "roles_by_source": {
-  "amazon": 10,
+  "amazon": 9,
   "ashby": 17,
   "greenhouse": 58,
   "icims": 6,
@@ -54,14 +56,14 @@
  },
  "roles_by_cycle": {
   "Summer 2027": 311,
-  "Fall 2026": 10,
-  "Not stated": 88
+  "Not stated": 88,
+  "Fall 2026": 9
  },
  "roles_by_region": {
-  "US": 409
+  "US": 408
  },
  "sponsorship_counts": {
-  "unknown": 293,
+  "unknown": 292,
   "citizens-only": 71,
   "no-sponsorship": 44,
   "offers": 1
@@ -71,7 +73,7 @@
  "enrichment_detail_fetches": 1,
  "purged_this_run": 0,
  "new_this_run": 0,
- "open_total": 409,
+ "open_total": 408,
  "detection_latency": {
   "median_minutes": 31.9,
   "p95_minutes": 710.6,
@@ -84,5 +86,5 @@
   "sample_size": 160
  },
  "role_scope": "ee",
- "rendered_at": "2026-12-17T19:19:50Z"
+ "rendered_at": "2026-12-17T19:50:02Z"
 }
