@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-17T14:50:09Z",
- "fetched_at": "2026-12-17T14:50:09Z",
- "duration_seconds": 1183.5,
+ "generated_at": "2026-12-17T15:20:37Z",
+ "fetched_at": "2026-12-17T15:20:37Z",
+ "duration_seconds": 1207.5,
  "companies_total": 5108,
  "companies_by_source": {
   "greenhouse": 1130,
@@ -19,27 +19,24 @@
   "jazzhr": 1,
   "icims": 1
  },
- "quarantined": 361,
+ "quarantined": 364,
  "workday_quarantined": 0,
- "fetched_ok": 3069,
- "fetch_errors": 1678,
+ "fetched_ok": 3111,
+ "fetch_errors": 1633,
  "errors_by_source": {
-  "workday": 1639,
-  "ashby": 1,
-  "greenhouse": 37,
-  "workable": 1
+  "workday": 1608,
+  "greenhouse": 25
  },
- "fetch_success_rate": 0.647,
- "fetch_success_rate_registry": 0.601,
- "snapshots_complete": 2959,
- "snapshots_partial": 110,
+ "fetch_success_rate": 0.656,
+ "fetch_success_rate_registry": 0.609,
+ "snapshots_complete": 3002,
+ "snapshots_partial": 109,
  "partial_by_reason": {
-  "result-cap": 109,
-  "malformed-response": 1
+  "result-cap": 109
  },
- "degraded_fetches": 1,
- "roles_matched": 166,
- "dropped_no_year_in_title": 119,
+ "degraded_fetches": 0,
+ "roles_matched": 168,
+ "dropped_no_year_in_title": 121,
  "dropped_offcycle_by_text": 33,
  "roles_cycle_inferred": 87,
  "roles_by_source": {
@@ -48,32 +45,32 @@
   "greenhouse": 57,
   "icims": 6,
   "lever": 13,
-  "oracle": 85,
+  "oracle": 86,
   "rippling": 2,
   "smartrecruiters": 10,
   "workable": 4,
   "workday": 203
  },
  "roles_by_cycle": {
-  "Summer 2027": 310,
+  "Summer 2027": 311,
   "Fall 2026": 10,
   "Not stated": 87
  },
  "roles_by_region": {
-  "US": 407
+  "US": 408
  },
  "sponsorship_counts": {
-  "unknown": 291,
+  "unknown": 292,
   "citizens-only": 71,
   "no-sponsorship": 44,
   "offers": 1
  },
  "posted_date_coverage": 0.995,
- "enriched_this_run": 46,
- "enrichment_detail_fetches": 1,
+ "enriched_this_run": 47,
+ "enrichment_detail_fetches": 2,
  "purged_this_run": 0,
- "new_this_run": 0,
- "open_total": 407,
+ "new_this_run": 1,
+ "open_total": 408,
  "detection_latency": {
   "median_minutes": 32.6,
   "p95_minutes": 710.6,
@@ -86,5 +83,5 @@
   "sample_size": 160
  },
  "role_scope": "ee",
- "rendered_at": "2026-12-17T14:50:09Z"
+ "rendered_at": "2026-12-17T15:20:37Z"
 }
