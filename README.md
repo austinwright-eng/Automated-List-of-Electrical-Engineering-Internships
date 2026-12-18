@@ -6,9 +6,9 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/austinwright-eng/Automated-List-of-Electrical-Engineering-Internships/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/austinwright-eng/Automated-List-of-Electrical-Engineering-Internships/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Faustinwright-eng.github.io%2FAutomated-List-of-Electrical-Engineering-Internships%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%2030%20min-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/feed.xml)
 
-### 399 open roles (273 listed below) · 26 new this week
+### 399 open roles (273 listed below) · 25 new this week
 
-4,811 employers tracked · data as of Dec 18, 2026 at 16:50 UTC
+4,811 employers tracked · data as of Dec 18, 2026 at 17:20 UTC
 
 _321 have a cycle the employer stated · 78 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -303,7 +303,7 @@ These postings never name a cycle — not in the title, not in the posting text 
 |---|---|---|---|---|---|
 | Vulcan Elements | Controls Engineering Intern 🆕 | [Apply](https://job-boards.greenhouse.io/vulcanelements/jobs/5503766008) | Benson, North Carolina | No skills listed | Dec 17, 2026 |
 | Vulcan Elements | SCADA/HMI Engineering Intern 🆕 | [Apply](https://job-boards.greenhouse.io/vulcanelements/jobs/5507034008) | Benson, NC | No skills listed | Dec 16, 2026 |
-| General Dynamics Mission Systems | Electrical Engineer – Entry Level - Intern Conversion 🇺🇸 🆕 | [Apply](https://careers-gdms.icims.com/jobs/75676/electrical-engineer-%e2%80%93-entry-level---intern-conversion/job?in_iframe=1) | Scottsdale, AZ, US | No skills listed | Dec 16, 2026 |
+| General Dynamics Mission Systems | Electrical Engineer – Entry Level - Intern Conversion 🇺🇸 | [Apply](https://careers-gdms.icims.com/jobs/75676/electrical-engineer-%e2%80%93-entry-level---intern-conversion/job?in_iframe=1) | Scottsdale, AZ, US | No skills listed | Dec 16, 2026 |
 | National Laboratory of the Rockies | Graduate Year Round Intern  - Agentic SI for Power System EMT Modeling and Simulations | [Apply](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Year-Round-Intern----Agentic-SI-for-Power-System-EMT-Modeling-and-Simulations_R14674) | Golden, CO | No skills listed | Dec 15, 2026 |
 | Tranetechn​ologies | Controls Engineer Co-op | [Apply](https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Grand-Rapids-Michigan/Controls-Engineer-Co-op_JR-21542) | Grand Rapids, Michigan | No skills listed | Dec 15, 2026 |
 | University of Virginia ✓ | Wireless Systems Deployment Technician Internship (Student Wage) 🆕 | [Apply](https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Wireless-Systems-Deployment-Technician-Internship--Student-Wage-_R0089761) | Charlottes​ville, VA | No skills listed | Dec 14, 2026 |
@@ -420,7 +420,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,151 of 5,108 registered boards returned successfully across 14 ATS platforms (66% of boards attempted, 61% of the full registry) · completed in 1193.4s · 116 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 3,119 of 5,108 registered boards returned successfully across 14 ATS platforms (65% of boards attempted, 61% of the full registry) · completed in 1209.5s · 117 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 
