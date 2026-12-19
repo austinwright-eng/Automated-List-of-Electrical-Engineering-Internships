@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T13:39:27Z",
- "fetched_at": "2026-12-19T13:39:27Z",
- "duration_seconds": 1121.4,
+ "generated_at": "2026-12-19T13:59:32Z",
+ "fetched_at": "2026-12-19T13:59:32Z",
+ "duration_seconds": 1136.0,
  "companies_total": 5108,
  "companies_by_source": {
   "greenhouse": 1130,
@@ -19,26 +19,25 @@
   "jazzhr": 1,
   "icims": 1
  },
- "quarantined": 378,
+ "quarantined": 385,
  "workday_quarantined": 0,
- "fetched_ok": 2970,
- "fetch_errors": 1760,
+ "fetched_ok": 3069,
+ "fetch_errors": 1654,
  "errors_by_source": {
-  "workday": 1665,
-  "oracle": 5,
-  "workable": 3,
-  "greenhouse": 87
+  "workday": 1606,
+  "greenhouse": 48
  },
- "fetch_success_rate": 0.628,
- "fetch_success_rate_registry": 0.581,
- "snapshots_complete": 2861,
- "snapshots_partial": 109,
+ "fetch_success_rate": 0.65,
+ "fetch_success_rate_registry": 0.601,
+ "snapshots_complete": 2957,
+ "snapshots_partial": 112,
  "partial_by_reason": {
-  "result-cap": 109
+  "result-cap": 111,
+  "malformed-response": 1
  },
- "degraded_fetches": 0,
- "roles_matched": 149,
- "dropped_no_year_in_title": 115,
+ "degraded_fetches": 1,
+ "roles_matched": 161,
+ "dropped_no_year_in_title": 116,
  "dropped_offcycle_by_text": 33,
  "roles_cycle_inferred": 79,
  "roles_by_source": {
@@ -85,5 +84,5 @@
   "sample_size": 164
  },
  "role_scope": "ee",
- "rendered_at": "2026-12-19T13:39:28Z"
+ "rendered_at": "2026-12-19T13:59:32Z"
 }
