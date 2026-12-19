@@ -8,7 +8,7 @@
 
 ### 403 open roles (277 listed below) · 30 new this week
 
-4,811 employers tracked · data as of Dec 19, 2026 at 15:19 UTC
+4,811 employers tracked · data as of Dec 19, 2026 at 15:49 UTC
 
 _324 have a cycle the employer stated · 79 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -97,7 +97,7 @@ If it helps you, a star means a lot and tells me to keep going.
 | Pacific Fusion | Summer 2027 Pulsed Power Engineering Internship 🆕 | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4556920009) | Los Lunas, NM | Python, MATLAB | Dec 18, 2026 |
 | Corsair | Digital Design Intern 🆕 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9046) | Milpitas, CA, United States | No skills listed | Dec 18, 2026 |
 | Planet | Intern, Electrical Engineer 🆕 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) | San Francisco, CA | Python, LLMs | Dec 17, 2026 |
-| WSP | Electrical Engineering Intern - Summer 2027 🆕 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100815) | Seattle, WA, United States | No skills listed | Dec 17, 2026 |
+| WSP | Electrical Engineering Intern - Summer 2027 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100815) | Seattle, WA, United States | No skills listed | Dec 17, 2026 |
 | Figure | Embedded Software Engineering Intern [Summer 2027] | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736969006) | San Jose, CA | Python, C++, Rust, Linux | Dec 16, 2026 |
 | Infleqtion | Summer 2027 Embedded Systems Intern - Time-Sensitive Networks | [Apply](https://apply.workable.com/coldquanta/j/08C5925B21/) | Louisville +8 more | Python, C++, Rust, Linux | Dec 15, 2026 |
 | Infleqtion | Summer 2027 Embedded Systems Intern - Distributed Online Decoders | [Apply](https://apply.workable.com/coldquanta/j/27D1E1EC6A/) | Louisville +8 more | Python, C++, Rust | Dec 15, 2026 |
@@ -425,7 +425,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 2,961 of 5,108 registered boards returned successfully across 14 ATS platforms (62% of boards attempted, 57% of the full registry) · completed in 1167.7s · 103 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 2,949 of 5,108 registered boards returned successfully across 14 ATS platforms (62% of boards attempted, 57% of the full registry) · completed in 1149.4s · 102 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 
