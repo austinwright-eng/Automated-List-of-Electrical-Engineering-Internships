@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T20:19:59Z",
- "fetched_at": "2026-12-19T20:19:59Z",
- "duration_seconds": 1173.6,
+ "generated_at": "2026-12-19T20:49:38Z",
+ "fetched_at": "2026-12-19T20:49:38Z",
+ "duration_seconds": 1154.4,
  "companies_total": 5108,
  "companies_by_source": {
   "greenhouse": 1130,
@@ -19,27 +19,27 @@
   "jazzhr": 1,
   "icims": 1
  },
- "quarantined": 345,
+ "quarantined": 347,
  "workday_quarantined": 0,
- "fetched_ok": 3135,
- "fetch_errors": 1628,
+ "fetched_ok": 3128,
+ "fetch_errors": 1633,
  "errors_by_source": {
-  "workday": 1561,
-  "workable": 3,
-  "greenhouse": 64
+  "workday": 1588,
+  "greenhouse": 42,
+  "workable": 3
  },
- "fetch_success_rate": 0.658,
- "fetch_success_rate_registry": 0.614,
- "snapshots_complete": 3021,
- "snapshots_partial": 114,
+ "fetch_success_rate": 0.657,
+ "fetch_success_rate_registry": 0.612,
+ "snapshots_complete": 3017,
+ "snapshots_partial": 111,
  "partial_by_reason": {
-  "result-cap": 114
+  "result-cap": 111
  },
  "degraded_fetches": 0,
- "roles_matched": 163,
- "dropped_no_year_in_title": 117,
- "dropped_offcycle_by_text": 37,
- "roles_cycle_inferred": 79,
+ "roles_matched": 165,
+ "dropped_no_year_in_title": 120,
+ "dropped_offcycle_by_text": 36,
+ "roles_cycle_inferred": 78,
  "roles_by_source": {
   "amazon": 9,
   "ashby": 16,
@@ -50,18 +50,18 @@
   "rippling": 2,
   "smartrecruiters": 11,
   "workable": 4,
-  "workday": 194
+  "workday": 193
  },
  "roles_by_cycle": {
   "Summer 2027": 315,
-  "Not stated": 79,
+  "Not stated": 78,
   "Fall 2026": 9
  },
  "roles_by_region": {
-  "US": 403
+  "US": 402
  },
  "sponsorship_counts": {
-  "unknown": 288,
+  "unknown": 287,
   "citizens-only": 70,
   "no-sponsorship": 44,
   "offers": 1
@@ -71,7 +71,7 @@
  "enrichment_detail_fetches": 1,
  "purged_this_run": 0,
  "new_this_run": 0,
- "open_total": 403,
+ "open_total": 402,
  "detection_latency": {
   "median_minutes": 26.7,
   "p95_minutes": 710.6,
@@ -80,9 +80,9 @@
   "basis": "roles published in the window with an exact source timestamp"
  },
  "posting_lifetime": {
-  "median_days": 26.0,
-  "sample_size": 164
+  "median_days": 26,
+  "sample_size": 165
  },
  "role_scope": "ee",
- "rendered_at": "2026-12-19T20:19:59Z"
+ "rendered_at": "2026-12-19T20:49:39Z"
 }
