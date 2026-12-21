@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-21T06:20:32Z",
- "fetched_at": "2026-12-21T06:20:32Z",
- "duration_seconds": 1205.3,
+ "generated_at": "2026-12-21T06:50:01Z",
+ "fetched_at": "2026-12-21T06:50:01Z",
+ "duration_seconds": 1176.8,
  "companies_total": 5108,
  "companies_by_source": {
   "greenhouse": 1130,
@@ -21,25 +21,25 @@
  },
  "quarantined": 349,
  "workday_quarantined": 0,
- "fetched_ok": 3132,
- "fetch_errors": 1627,
+ "fetched_ok": 3104,
+ "fetch_errors": 1655,
  "errors_by_source": {
-  "workday": 1626,
-  "lever": 1
+  "workday": 1654,
+  "greenhouse": 1
  },
- "fetch_success_rate": 0.658,
- "fetch_success_rate_registry": 0.613,
- "snapshots_complete": 3019,
+ "fetch_success_rate": 0.652,
+ "fetch_success_rate_registry": 0.608,
+ "snapshots_complete": 2991,
  "snapshots_partial": 113,
  "partial_by_reason": {
   "result-cap": 112,
   "malformed-response": 1
  },
  "degraded_fetches": 1,
- "roles_matched": 162,
- "dropped_no_year_in_title": 119,
- "dropped_offcycle_by_text": 33,
- "roles_cycle_inferred": 68,
+ "roles_matched": 168,
+ "dropped_no_year_in_title": 120,
+ "dropped_offcycle_by_text": 34,
+ "roles_cycle_inferred": 69,
  "roles_by_source": {
   "amazon": 9,
   "ashby": 16,
@@ -50,20 +50,20 @@
   "rippling": 2,
   "smartrecruiters": 11,
   "workable": 4,
-  "workday": 187
+  "workday": 188
  },
  "roles_by_cycle": {
   "Summer 2027": 315,
-  "Not stated": 68,
+  "Not stated": 69,
   "Fall 2026": 9
  },
  "roles_by_region": {
-  "US": 392
+  "US": 393
  },
  "sponsorship_counts": {
   "unknown": 279,
   "citizens-only": 70,
-  "no-sponsorship": 42,
+  "no-sponsorship": 43,
   "offers": 1
  },
  "posted_date_coverage": 0.995,
@@ -71,7 +71,7 @@
  "enrichment_detail_fetches": 1,
  "purged_this_run": 0,
  "new_this_run": 0,
- "open_total": 392,
+ "open_total": 393,
  "detection_latency": {
   "median_minutes": 26.7,
   "p95_minutes": 710.6,
@@ -84,5 +84,5 @@
   "sample_size": 165
  },
  "role_scope": "ee",
- "rendered_at": "2026-12-21T06:20:32Z"
+ "rendered_at": "2026-12-21T06:50:01Z"
 }
