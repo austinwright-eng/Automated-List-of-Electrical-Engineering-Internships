@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-21T00:07:13Z",
- "fetched_at": "2026-12-21T00:07:13Z",
- "duration_seconds": 1139.9,
+ "generated_at": "2026-12-21T00:28:09Z",
+ "fetched_at": "2026-12-21T00:28:09Z",
+ "duration_seconds": 1178.1,
  "companies_total": 5108,
  "companies_by_source": {
   "greenhouse": 1130,
@@ -21,25 +21,24 @@
  },
  "quarantined": 349,
  "workday_quarantined": 0,
- "fetched_ok": 3080,
- "fetch_errors": 1679,
+ "fetched_ok": 3121,
+ "fetch_errors": 1638,
  "errors_by_source": {
-  "workday": 1640,
-  "greenhouse": 39
+  "workday": 1598,
+  "greenhouse": 40
  },
- "fetch_success_rate": 0.647,
- "fetch_success_rate_registry": 0.603,
- "snapshots_complete": 2965,
- "snapshots_partial": 115,
+ "fetch_success_rate": 0.656,
+ "fetch_success_rate_registry": 0.611,
+ "snapshots_complete": 3007,
+ "snapshots_partial": 114,
  "partial_by_reason": {
-  "result-cap": 114,
-  "malformed-response": 1
+  "result-cap": 114
  },
- "degraded_fetches": 1,
- "roles_matched": 161,
+ "degraded_fetches": 0,
+ "roles_matched": 154,
  "dropped_no_year_in_title": 119,
- "dropped_offcycle_by_text": 33,
- "roles_cycle_inferred": 72,
+ "dropped_offcycle_by_text": 34,
+ "roles_cycle_inferred": 68,
  "roles_by_source": {
   "amazon": 9,
   "ashby": 16,
@@ -50,18 +49,18 @@
   "rippling": 2,
   "smartrecruiters": 11,
   "workable": 4,
-  "workday": 191
+  "workday": 187
  },
  "roles_by_cycle": {
   "Summer 2027": 315,
-  "Not stated": 72,
+  "Not stated": 68,
   "Fall 2026": 9
  },
  "roles_by_region": {
-  "US": 396
+  "US": 392
  },
  "sponsorship_counts": {
-  "unknown": 283,
+  "unknown": 279,
   "citizens-only": 70,
   "no-sponsorship": 42,
   "offers": 1
@@ -69,9 +68,9 @@
  "posted_date_coverage": 0.995,
  "enriched_this_run": 38,
  "enrichment_detail_fetches": 1,
- "purged_this_run": 0,
+ "purged_this_run": 5,
  "new_this_run": 0,
- "open_total": 396,
+ "open_total": 392,
  "detection_latency": {
   "median_minutes": 26.7,
   "p95_minutes": 710.6,
@@ -84,5 +83,5 @@
   "sample_size": 165
  },
  "role_scope": "ee",
- "rendered_at": "2026-12-21T00:07:13Z"
+ "rendered_at": "2026-12-21T00:28:09Z"
 }
