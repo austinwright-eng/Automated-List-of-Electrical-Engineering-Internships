@@ -8,7 +8,7 @@
 
 ### 391 open roles (269 listed below) · 24 new this week
 
-4,811 employers tracked · data as of Dec 23, 2026 at 14:50 UTC
+4,811 employers tracked · data as of Dec 23, 2026 at 15:21 UTC
 
 _325 have a cycle the employer stated · 66 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -317,7 +317,7 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Base Power | Hardware Engineering Intern | [Apply](https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4) | San Carlos, CA | No skills listed | Dec 11, 2026 |
 | Redwood Materials | Power Systems Intern | [Apply](https://boards.greenhouse.io/redwoodmaterials/jobs/6285969004?gh_jid=6285969004) | San Francisco, California, United States | Python, C++, MATLAB | Dec 11, 2026 |
 | Nokia | Optical Sensing Hardware Dev Co-Op | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42217) | United States | Python, Linux | Dec 11, 2026 |
-| FormFactor ✓ | Semiconduc​tor Engineering Intern 🆕 _(2 openings)_ | [Apply](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Farmers-Branch-TX/Semiconductor-Engineering-Intern_JR101609) [#2](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Farmers-Branch-TX/Semiconductor-Engineering-Intern_JR101654) | Farmers Branch, TX | No skills listed | Dec 10, 2026 |
+| FormFactor ✓ | Semiconduc​tor Engineering Intern _(2 openings)_ | [Apply](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Farmers-Branch-TX/Semiconductor-Engineering-Intern_JR101609) [#2](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Farmers-Branch-TX/Semiconductor-Engineering-Intern_JR101654) | Farmers Branch, TX | No skills listed | Dec 10, 2026 |
 | Nokia | Photonic Integrated Circuits Test Coop | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42065) | United States | Python | Dec 10, 2026 |
 | ACCIONA | Electrical Engineer Intern | [Apply](https://acciona.wd3.myworkdayjobs.com/acciona_employment_channel/job/Illinois/Electrical-Engineer-Intern_20104110) | Illinois | No skills listed | Dec 09, 2026 |
 | ACCIONA | SCADA/Network Engineer Intern | [Apply](https://acciona.wd3.myworkdayjobs.com/acciona_employment_channel/job/Illinois/SCADA-Network-Engineer-Intern_20104620) | Illinois | No skills listed | Dec 09, 2026 |
@@ -414,7 +414,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,077 of 5,108 registered boards returned successfully across 14 ATS platforms (64% of boards attempted, 60% of the full registry) · completed in 1172.6s · 116 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 3,150 of 5,108 registered boards returned successfully across 14 ATS platforms (66% of boards attempted, 61% of the full registry) · completed in 1233.9s · 116 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 
