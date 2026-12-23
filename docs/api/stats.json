@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-23T16:50:30Z",
- "fetched_at": "2026-12-23T16:50:30Z",
- "duration_seconds": 1196.1,
+ "generated_at": "2026-12-23T17:11:29Z",
+ "fetched_at": "2026-12-23T17:11:29Z",
+ "duration_seconds": 1190.5,
  "companies_total": 5108,
  "companies_by_source": {
   "greenhouse": 1130,
@@ -19,26 +19,26 @@
   "jazzhr": 1,
   "icims": 1
  },
- "quarantined": 352,
+ "quarantined": 353,
  "workday_quarantined": 0,
- "fetched_ok": 3104,
- "fetch_errors": 1652,
+ "fetched_ok": 3125,
+ "fetch_errors": 1630,
  "errors_by_source": {
-  "workday": 1610,
-  "greenhouse": 42
+  "workday": 1557,
+  "greenhouse": 73
  },
- "fetch_success_rate": 0.653,
- "fetch_success_rate_registry": 0.608,
- "snapshots_complete": 2986,
- "snapshots_partial": 118,
+ "fetch_success_rate": 0.657,
+ "fetch_success_rate_registry": 0.612,
+ "snapshots_complete": 3006,
+ "snapshots_partial": 119,
  "partial_by_reason": {
-  "result-cap": 112,
+  "result-cap": 113,
   "malformed-response": 6
  },
  "degraded_fetches": 6,
- "roles_matched": 151,
- "dropped_no_year_in_title": 117,
- "dropped_offcycle_by_text": 37,
+ "roles_matched": 161,
+ "dropped_no_year_in_title": 114,
+ "dropped_offcycle_by_text": 35,
  "roles_cycle_inferred": 66,
  "roles_by_source": {
   "amazon": 9,
@@ -50,28 +50,28 @@
   "rippling": 2,
   "smartrecruiters": 11,
   "workable": 4,
-  "workday": 187
+  "workday": 188
  },
  "roles_by_cycle": {
-  "Summer 2027": 316,
+  "Summer 2027": 317,
   "Not stated": 66,
   "Fall 2026": 9
  },
  "roles_by_region": {
-  "US": 391
+  "US": 392
  },
  "sponsorship_counts": {
-  "unknown": 277,
+  "unknown": 278,
   "citizens-only": 70,
   "no-sponsorship": 42,
   "offers": 2
  },
  "posted_date_coverage": 0.995,
- "enriched_this_run": 38,
- "enrichment_detail_fetches": 0,
+ "enriched_this_run": 39,
+ "enrichment_detail_fetches": 1,
  "purged_this_run": 0,
- "new_this_run": 0,
- "open_total": 391,
+ "new_this_run": 1,
+ "open_total": 392,
  "detection_latency": {
   "median_minutes": 24.2,
   "p95_minutes": 48.0,
@@ -84,5 +84,5 @@
   "sample_size": 168
  },
  "role_scope": "ee",
- "rendered_at": "2026-12-23T16:50:30Z"
+ "rendered_at": "2026-12-23T17:11:29Z"
 }
