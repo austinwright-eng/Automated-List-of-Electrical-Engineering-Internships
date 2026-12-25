@@ -8,7 +8,7 @@
 
 ### 392 open roles (268 listed below) · 20 new this week
 
-4,811 employers tracked · data as of Dec 25, 2026 at 17:09 UTC
+4,811 employers tracked · data as of Dec 25, 2026 at 17:30 UTC
 
 _326 have a cycle the employer stated · 66 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -108,7 +108,7 @@ If it helps you, a star means a lot and tells me to keep going.
 | Amazon ✓ | Cloud Hardware Development Engineer Intern (Mechanical/Thermal), Annapurna Labs - 2027 | [Apply](https://www.amazon.jobs/en/jobs/10628679/cloud-hardware-development-engineer-intern-mechanical-thermal-annapurna-labs-2027) | Austin, Texas, USA | Python, MATLAB, AWS | Dec 14, 2026 |
 | Skydio ✓ | Wireless Software Engineer Intern - Summer 2027 | [Apply](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639) | San Mateo, California, United States | Python, C++, SQL | Dec 14, 2026 |
 | AECOM | Electrical Engineering Intern | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166991679) | Chicago, IL, United States (Hybrid) | No skills listed | Dec 14, 2026 |
-| Chemours | Electrical Engineer Co-Op 🆕 | [Apply](https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---WV---Parkersburg/Electrical-Engineer-Co-Op_JR15436) | US - WV - Parkersburg | No skills listed | Dec 11, 2026 |
+| Chemours | Electrical Engineer Co-Op | [Apply](https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---WV---Parkersburg/Electrical-Engineer-Co-Op_JR15436) | US - WV - Parkersburg | No skills listed | Dec 11, 2026 |
 | Amazon ✓ | Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo 🇺🇸 | [Apply](https://www.amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo) | Redmond, Washington, USA | Python, C++, Verilog | Dec 11, 2026 |
 | Ralliant | Silicon Photonics Engineering Intern (Summer 2027) | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11317) | Beaverton, OR, United States | Python, MATLAB | Dec 10, 2026 |
 | Samsung Research America ✓ | 2027 Summer Intern, Wireless Connectivity & AI Incubation Research | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002) | 6105 Tennyson Pkwy +2 more | Python, Java, C++, Rust | Dec 09, 2026 |
@@ -409,7 +409,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,146 of 5,108 registered boards returned successfully across 14 ATS platforms (66% of boards attempted, 61% of the full registry) · completed in 1151.3s · 114 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 3,129 of 5,108 registered boards returned successfully across 14 ATS platforms (65% of boards attempted, 61% of the full registry) · completed in 1153.5s · 114 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 
