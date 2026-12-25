@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-25T23:19:38Z",
- "fetched_at": "2026-12-25T23:19:38Z",
- "duration_seconds": 1152.4,
+ "generated_at": "2026-12-25T23:49:27Z",
+ "fetched_at": "2026-12-25T23:49:27Z",
+ "duration_seconds": 1143.1,
  "companies_total": 5108,
  "companies_by_source": {
   "greenhouse": 1130,
@@ -21,25 +21,24 @@
  },
  "quarantined": 389,
  "workday_quarantined": 0,
- "fetched_ok": 3039,
- "fetch_errors": 1680,
+ "fetched_ok": 3130,
+ "fetch_errors": 1589,
  "errors_by_source": {
-  "workday": 1602,
-  "workable": 2,
-  "greenhouse": 76
+  "workday": 1587,
+  "oracle": 2
  },
- "fetch_success_rate": 0.644,
- "fetch_success_rate_registry": 0.595,
- "snapshots_complete": 2925,
- "snapshots_partial": 114,
+ "fetch_success_rate": 0.663,
+ "fetch_success_rate_registry": 0.613,
+ "snapshots_complete": 3015,
+ "snapshots_partial": 115,
  "partial_by_reason": {
-  "result-cap": 114
+  "result-cap": 115
  },
  "degraded_fetches": 0,
  "roles_matched": 160,
- "dropped_no_year_in_title": 116,
- "dropped_offcycle_by_text": 35,
- "roles_cycle_inferred": 68,
+ "dropped_no_year_in_title": 114,
+ "dropped_offcycle_by_text": 34,
+ "roles_cycle_inferred": 67,
  "roles_by_source": {
   "amazon": 9,
   "ashby": 16,
@@ -50,20 +49,20 @@
   "rippling": 2,
   "smartrecruiters": 11,
   "workable": 5,
-  "workday": 187
+  "workday": 186
  },
  "roles_by_cycle": {
   "Summer 2027": 317,
-  "Not stated": 68,
+  "Not stated": 67,
   "Fall 2026": 9
  },
  "roles_by_region": {
-  "US": 394
+  "US": 393
  },
  "sponsorship_counts": {
   "unknown": 280,
   "citizens-only": 69,
-  "no-sponsorship": 43,
+  "no-sponsorship": 42,
   "offers": 2
  },
  "posted_date_coverage": 0.995,
@@ -71,7 +70,7 @@
  "enrichment_detail_fetches": 0,
  "purged_this_run": 0,
  "new_this_run": 0,
- "open_total": 394,
+ "open_total": 393,
  "detection_latency": {
   "median_minutes": 29.0,
   "p95_minutes": 33.0,
@@ -84,5 +83,5 @@
   "sample_size": 169
  },
  "role_scope": "ee",
- "rendered_at": "2026-12-25T23:19:39Z"
+ "rendered_at": "2026-12-25T23:49:28Z"
 }
