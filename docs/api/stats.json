@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-25T10:50:02Z",
- "fetched_at": "2026-12-25T10:50:02Z",
- "duration_seconds": 1178.7,
+ "generated_at": "2026-12-25T11:19:39Z",
+ "fetched_at": "2026-12-25T11:19:39Z",
+ "duration_seconds": 1149.8,
  "companies_total": 5108,
  "companies_by_source": {
   "greenhouse": 1130,
@@ -19,28 +19,26 @@
   "jazzhr": 1,
   "icims": 1
  },
- "quarantined": 347,
+ "quarantined": 357,
  "workday_quarantined": 0,
- "fetched_ok": 3084,
- "fetch_errors": 1677,
+ "fetched_ok": 3020,
+ "fetch_errors": 1731,
  "errors_by_source": {
-  "workday": 1613,
-  "greenhouse": 57,
-  "ashby": 3,
-  "workable": 4
+  "workday": 1669,
+  "greenhouse": 62
  },
- "fetch_success_rate": 0.648,
- "fetch_success_rate_registry": 0.604,
- "snapshots_complete": 2966,
- "snapshots_partial": 118,
+ "fetch_success_rate": 0.636,
+ "fetch_success_rate_registry": 0.591,
+ "snapshots_complete": 2909,
+ "snapshots_partial": 111,
  "partial_by_reason": {
-  "result-cap": 118
+  "result-cap": 111
  },
  "degraded_fetches": 0,
- "roles_matched": 159,
- "dropped_no_year_in_title": 117,
- "dropped_offcycle_by_text": 35,
- "roles_cycle_inferred": 67,
+ "roles_matched": 156,
+ "dropped_no_year_in_title": 108,
+ "dropped_offcycle_by_text": 34,
+ "roles_cycle_inferred": 66,
  "roles_by_source": {
   "amazon": 9,
   "ashby": 16,
@@ -51,20 +49,20 @@
   "rippling": 2,
   "smartrecruiters": 11,
   "workable": 5,
-  "workday": 187
+  "workday": 186
  },
  "roles_by_cycle": {
   "Summer 2027": 317,
-  "Not stated": 67,
+  "Not stated": 66,
   "Fall 2026": 9
  },
  "roles_by_region": {
-  "US": 393
+  "US": 392
  },
  "sponsorship_counts": {
   "unknown": 279,
   "citizens-only": 69,
-  "no-sponsorship": 43,
+  "no-sponsorship": 42,
   "offers": 2
  },
  "posted_date_coverage": 0.995,
@@ -72,7 +70,7 @@
  "enrichment_detail_fetches": 0,
  "purged_this_run": 0,
  "new_this_run": 0,
- "open_total": 393,
+ "open_total": 392,
  "detection_latency": {
   "median_minutes": 24.2,
   "p95_minutes": 29.0,
@@ -85,5 +83,5 @@
   "sample_size": 169
  },
  "role_scope": "ee",
- "rendered_at": "2026-12-25T10:50:02Z"
+ "rendered_at": "2026-12-25T11:19:39Z"
 }
