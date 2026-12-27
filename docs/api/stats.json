@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-27T00:09:56Z",
- "fetched_at": "2026-12-27T00:09:56Z",
- "duration_seconds": 1137.1,
+ "generated_at": "2026-12-27T00:30:06Z",
+ "fetched_at": "2026-12-27T00:30:06Z",
+ "duration_seconds": 1149.4,
  "companies_total": 5108,
  "companies_by_source": {
   "greenhouse": 1130,
@@ -19,28 +19,27 @@
   "jazzhr": 1,
   "icims": 1
  },
- "quarantined": 354,
+ "quarantined": 356,
  "workday_quarantined": 0,
- "fetched_ok": 3032,
- "fetch_errors": 1722,
+ "fetched_ok": 3064,
+ "fetch_errors": 1688,
  "errors_by_source": {
-  "workday": 1638,
-  "greenhouse": 82,
-  "recruitee": 1,
+  "workday": 1613,
+  "greenhouse": 74,
   "workable": 1
  },
- "fetch_success_rate": 0.638,
- "fetch_success_rate_registry": 0.594,
- "snapshots_complete": 2919,
- "snapshots_partial": 113,
+ "fetch_success_rate": 0.645,
+ "fetch_success_rate_registry": 0.6,
+ "snapshots_complete": 2952,
+ "snapshots_partial": 112,
  "partial_by_reason": {
-  "result-cap": 113
+  "result-cap": 112
  },
  "degraded_fetches": 0,
- "roles_matched": 142,
- "dropped_no_year_in_title": 121,
+ "roles_matched": 149,
+ "dropped_no_year_in_title": 120,
  "dropped_offcycle_by_text": 34,
- "roles_cycle_inferred": 64,
+ "roles_cycle_inferred": 63,
  "roles_by_source": {
   "amazon": 9,
   "ashby": 14,
@@ -51,18 +50,18 @@
   "rippling": 2,
   "smartrecruiters": 11,
   "workable": 5,
-  "workday": 185
+  "workday": 184
  },
  "roles_by_cycle": {
   "Summer 2027": 316,
-  "Not stated": 64,
+  "Not stated": 63,
   "Fall 2026": 9
  },
  "roles_by_region": {
-  "US": 389
+  "US": 388
  },
  "sponsorship_counts": {
-  "unknown": 277,
+  "unknown": 276,
   "citizens-only": 68,
   "no-sponsorship": 42,
   "offers": 2
@@ -72,7 +71,7 @@
  "enrichment_detail_fetches": 0,
  "purged_this_run": 0,
  "new_this_run": 0,
- "open_total": 389,
+ "open_total": 388,
  "detection_latency": {
   "median_minutes": 29.0,
   "p95_minutes": 33.0,
@@ -85,5 +84,5 @@
   "sample_size": 170
  },
  "role_scope": "ee",
- "rendered_at": "2026-12-27T00:09:56Z"
+ "rendered_at": "2026-12-27T00:30:07Z"
 }
