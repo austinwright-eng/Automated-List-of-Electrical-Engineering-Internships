@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-28T18:50:24Z",
- "fetched_at": "2026-12-28T18:50:24Z",
- "duration_seconds": 1198.0,
+ "generated_at": "2026-12-28T19:20:38Z",
+ "fetched_at": "2026-12-28T19:20:38Z",
+ "duration_seconds": 1204.0,
  "companies_total": 5108,
  "companies_by_source": {
   "greenhouse": 1130,
@@ -21,25 +21,24 @@
  },
  "quarantined": 357,
  "workday_quarantined": 0,
- "fetched_ok": 3068,
- "fetch_errors": 1683,
+ "fetched_ok": 3185,
+ "fetch_errors": 1566,
  "errors_by_source": {
-  "workday": 1629,
-  "greenhouse": 54
+  "workday": 1566
  },
- "fetch_success_rate": 0.646,
- "fetch_success_rate_registry": 0.601,
- "snapshots_complete": 2958,
- "snapshots_partial": 110,
+ "fetch_success_rate": 0.67,
+ "fetch_success_rate_registry": 0.624,
+ "snapshots_complete": 3069,
+ "snapshots_partial": 116,
  "partial_by_reason": {
-  "result-cap": 108,
-  "malformed-response": 2
+  "result-cap": 111,
+  "malformed-response": 5
  },
- "degraded_fetches": 2,
- "roles_matched": 154,
- "dropped_no_year_in_title": 118,
+ "degraded_fetches": 5,
+ "roles_matched": 160,
+ "dropped_no_year_in_title": 127,
  "dropped_offcycle_by_text": 34,
- "roles_cycle_inferred": 66,
+ "roles_cycle_inferred": 65,
  "roles_by_source": {
   "amazon": 9,
   "ashby": 14,
@@ -50,18 +49,18 @@
   "rippling": 2,
   "smartrecruiters": 11,
   "workable": 5,
-  "workday": 185
+  "workday": 184
  },
  "roles_by_cycle": {
   "Summer 2027": 319,
-  "Not stated": 66,
+  "Not stated": 65,
   "Fall 2026": 9
  },
  "roles_by_region": {
-  "US": 394
+  "US": 393
  },
  "sponsorship_counts": {
-  "unknown": 280,
+  "unknown": 279,
   "citizens-only": 68,
   "no-sponsorship": 44,
   "offers": 2
@@ -71,7 +70,7 @@
  "enrichment_detail_fetches": 0,
  "purged_this_run": 0,
  "new_this_run": 0,
- "open_total": 394,
+ "open_total": 393,
  "detection_latency": {
   "median_minutes": 29.0,
   "p95_minutes": 33.0,
@@ -84,5 +83,5 @@
   "sample_size": 170
  },
  "role_scope": "ee",
- "rendered_at": "2026-12-28T18:50:24Z"
+ "rendered_at": "2026-12-28T19:20:38Z"
 }
