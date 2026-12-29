@@ -8,7 +8,7 @@
 
 ### 386 open roles (264 listed below) · 17 new this week
 
-4,811 employers tracked · data as of Dec 29, 2026 at 13:49 UTC
+4,811 employers tracked · data as of Dec 29, 2026 at 14:20 UTC
 
 _329 have a cycle the employer stated · 57 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -307,7 +307,7 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Powell | Electrical Engineering Intern 🛂 🆕 _(2 openings)_ | [Apply](https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8263) [#2](https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8264) | Houston, TX, United States | No skills listed | Dec 27, 2026 |
 | Astera Labs ✓ | Product Applications Engineer Intern (Custom Silicon) | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005) | San Jose, CA | Python, C++ | Dec 25, 2026 |
 | Evolve Technology | Electrical Engineering Intern (Summer 27') | [Apply](https://apply.workable.com/evolv-technology/j/0419C27B80/) | Waltham, Massachuse​tts, United States | Python | Dec 23, 2026 |
-| Johnson Controls ✓ | Controls Systems Engineer Intern 🆕 | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Controls-Systems-Engineer-Intern_WD30288488) | New Freedom-Pennsylvania-United States… | MATLAB | Dec 21, 2026 |
+| Johnson Controls ✓ | Controls Systems Engineer Intern | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Controls-Systems-Engineer-Intern_WD30288488) | New Freedom-Pennsylvania-United States… | MATLAB | Dec 21, 2026 |
 | Micron Technology ✓ | Intern - SSD Firmware | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR120703) | San Jose, CA | Python, C++, Git | Dec 18, 2026 |
 | Nokia | Quantum Optics and RF Hardware Intern | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42799) | United States | Python, MATLAB | Dec 18, 2026 |
 | Arcadis | Electrical Engineer Intern | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46832) | Columbus, OH, United States | No skills listed | Dec 18, 2026 |
@@ -400,7 +400,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,155 of 5,108 registered boards returned successfully across 14 ATS platforms (66% of boards attempted, 61% of the full registry) · completed in 1169.9s · 116 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 3,090 of 5,108 registered boards returned successfully across 14 ATS platforms (65% of boards attempted, 60% of the full registry) · completed in 1167.8s · 110 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 
