@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-30T04:49:21Z",
- "fetched_at": "2026-12-30T04:49:21Z",
- "duration_seconds": 1134.2,
+ "generated_at": "2026-12-30T05:19:46Z",
+ "fetched_at": "2026-12-30T05:19:46Z",
+ "duration_seconds": 1157.5,
  "companies_total": 5108,
  "companies_by_source": {
   "greenhouse": 1130,
@@ -19,28 +19,27 @@
   "jazzhr": 1,
   "icims": 1
  },
- "quarantined": 351,
+ "quarantined": 368,
  "workday_quarantined": 0,
- "fetched_ok": 3061,
- "fetch_errors": 1696,
+ "fetched_ok": 3063,
+ "fetch_errors": 1677,
  "errors_by_source": {
-  "workday": 1658,
-  "workable": 3,
-  "greenhouse": 35
+  "workday": 1634,
+  "workable": 22,
+  "greenhouse": 21
  },
- "fetch_success_rate": 0.643,
- "fetch_success_rate_registry": 0.599,
+ "fetch_success_rate": 0.646,
+ "fetch_success_rate_registry": 0.6,
  "snapshots_complete": 2950,
- "snapshots_partial": 111,
+ "snapshots_partial": 113,
  "partial_by_reason": {
-  "result-cap": 110,
-  "malformed-response": 1
+  "result-cap": 113
  },
- "degraded_fetches": 1,
- "roles_matched": 159,
- "dropped_no_year_in_title": 125,
- "dropped_offcycle_by_text": 34,
- "roles_cycle_inferred": 58,
+ "degraded_fetches": 0,
+ "roles_matched": 152,
+ "dropped_no_year_in_title": 126,
+ "dropped_offcycle_by_text": 33,
+ "roles_cycle_inferred": 57,
  "roles_by_source": {
   "amazon": 9,
   "ashby": 14,
@@ -51,28 +50,28 @@
   "rippling": 2,
   "smartrecruiters": 10,
   "workable": 5,
-  "workday": 183
+  "workday": 182
  },
  "roles_by_cycle": {
   "Summer 2027": 321,
-  "Not stated": 58,
+  "Not stated": 57,
   "Fall 2026": 9
  },
  "roles_by_region": {
-  "US": 388
+  "US": 387
  },
  "sponsorship_counts": {
   "unknown": 274,
   "citizens-only": 70,
-  "no-sponsorship": 42,
+  "no-sponsorship": 41,
   "offers": 2
  },
  "posted_date_coverage": 0.995,
- "enriched_this_run": 38,
+ "enriched_this_run": 37,
  "enrichment_detail_fetches": 0,
  "purged_this_run": 0,
- "new_this_run": 1,
- "open_total": 388,
+ "new_this_run": 0,
+ "open_total": 387,
  "detection_latency": {
   "median_minutes": 34.3,
   "p95_minutes": 36.1,
@@ -85,5 +84,5 @@
   "sample_size": 172
  },
  "role_scope": "ee",
- "rendered_at": "2026-12-30T04:49:22Z"
+ "rendered_at": "2026-12-30T05:19:47Z"
 }
