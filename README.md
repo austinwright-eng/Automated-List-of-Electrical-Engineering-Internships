@@ -8,7 +8,7 @@
 
 ### 386 open roles (264 listed below) · 17 new this week
 
-4,811 employers tracked · data as of Dec 30, 2026 at 13:49 UTC
+4,811 employers tracked · data as of Dec 30, 2026 at 14:20 UTC
 
 _329 have a cycle the employer stated · 57 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -93,7 +93,7 @@ If it helps you, a star means a lot and tells me to keep going.
 | Commonwealth Fusion Systems | Intern - Microwave Engineer - Summer 2027 🆕 | [Apply](https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77) | Devens, MA | MATLAB | Dec 29, 2026 |
 | Stantec | Electrical Engineering Intern - Buildings (Summer 2027) 🆕 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009468) | Phoenix, AZ, United States | No skills listed | Dec 28, 2026 |
 | Stantec | Electrical Engineering Intern - Buildings (Summer 2027) 🆕 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009469) | Boise, ID, United States | No skills listed | Dec 28, 2026 |
-| Stantec | Electrical Engineering Intern - Buildings (Summer 2027) 🆕 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009466) | Denver, CO, United States | No skills listed | Dec 28, 2026 |
+| Stantec | Electrical Engineering Intern - Buildings (Summer 2027) | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009466) | Denver, CO, United States | No skills listed | Dec 28, 2026 |
 | SharkNinja | Summer 2027 Electrical Engineering Intern (May to August) | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4723161006) | Needham, MA, United States | No skills listed | Dec 23, 2026 |
 | Verkada ✓ | Hardware Engineer (Summer Co-Op 2027) | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5331186007) | San Mateo, CA United States | No skills listed | Dec 21, 2026 |
 | Moog | Intern, Design Engineering - Embedded Systems | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086) | Blacksburg, VA | Python, C++, Computer Vision, Verilog | Dec 18, 2026 |
@@ -400,7 +400,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,090 of 5,108 registered boards returned successfully across 14 ATS platforms (65% of boards attempted, 60% of the full registry) · completed in 1140.7s · 112 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 3,115 of 5,108 registered boards returned successfully across 14 ATS platforms (65% of boards attempted, 61% of the full registry) · completed in 1201.9s · 113 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 
