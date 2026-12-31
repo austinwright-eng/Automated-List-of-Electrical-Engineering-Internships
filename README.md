@@ -6,11 +6,11 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/austinwright-eng/Automated-List-of-Electrical-Engineering-Internships/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/austinwright-eng/Automated-List-of-Electrical-Engineering-Internships/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Faustinwright-eng.github.io%2FAutomated-List-of-Electrical-Engineering-Internships%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%2030%20min-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/feed.xml)
 
-### 386 open roles (263 listed below) · 16 new this week
+### 387 open roles (263 listed below) · 17 new this week
 
-4,811 employers tracked · data as of Dec 31, 2026 at 16:20 UTC
+4,811 employers tracked · data as of Dec 31, 2026 at 16:49 UTC
 
-_331 have a cycle the employer stated · 55 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
+_332 have a cycle the employer stated · 55 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
 **[🖥️ Live dashboard](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/)** · **[📡 RSS](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/feed.xml)** · **[⚙️ JSON API](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/api/jobs.json)**
 
@@ -90,6 +90,7 @@ If it helps you, a star means a lot and tells me to keep going.
 
 | Company | Role | Apply | Location | Skills | Posted |
 |---|---|---|---|---|---|
+| Samsung Research America ✓ | 2027 Summer Intern, AI Wireless Research 🆕 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002) | 6105 Tennyson Pkwy +2 more | Python, PyTorch, scikit-learn, Pandas | Dec 31, 2026 |
 | Nuro ✓ | 2027 Summer Intern, Embedded Software Engineer 🆕 | [Apply](https://nuro.ai/careersitem?gh_jid=8470421) | Mountain View, California (HQ) | C++ | Dec 30, 2026 |
 | WSP | Electrical Engineering Intern - Summer 2027 🆕 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101947) | Phoenix +5 more | No skills listed | Dec 30, 2026 |
 | Commonwealth Fusion Systems | Intern - Microwave Engineer - Summer 2027 🆕 | [Apply](https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77) | Devens, MA | MATLAB | Dec 29, 2026 |
@@ -134,7 +135,6 @@ If it helps you, a star means a lot and tells me to keep going.
 | General Dynamics Mission Systems | Electrical Engineer Internship (Summer 2027) 🇺🇸 | [Apply](https://careers-gdms.icims.com/jobs/81834/electrical-engineer-internship-%28summer-2027%29/job?in_iframe=1) | Ft. Wayne, IN, US | No skills listed | Dec 03, 2026 |
 | Samsung Research America ✓ | 2027 Summer Intern, AI Wireless Research | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002) | Berkeley Heights +2 more | Python, PyTorch, TensorFlow, scikit-learn | Dec 02, 2026 |
 | Rivet Industries | Intern, Hardware Engineering (Summer 2027) 🛂 | [Apply](https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735) | San Jose, CA | No skills listed | Dec 02, 2026 |
-| Samsung Research America ✓ | 2027 Summer Intern, AI Algorithm Design for 6G Wireless Communicat​ion | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8962812002) | 6105 Tennyson Pkwy +2 more | Python, C++, MATLAB | Dec 01, 2026 |
 | Bosch ✓ | Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164349935) | Atlanta, GA, United States | Python, JavaScript, LLMs | Nov 30, 2026 |
 | Allegion | Summer Intern - Controls Engineering | [Apply](https://allegion.wd5.myworkdayjobs.com/careers/job/Indianapolis-IN---Tobey-Dr/Summer-Intern---Controls-Engineering_JR38425-1) | Indianapol​is, IN - Tobey Dr | No skills listed | Nov 25, 2026 |
 | Zebra Technologies ✓ | 2027 Summer Internship (US) - Electrical Engineer, Advanced Data Capture 🛂 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Electrical-Engineer--Advanced-Data-Capture_JR103913) | Holtsville, New York | Python, C++, MATLAB | Nov 25, 2026 |
@@ -306,7 +306,7 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Company | Role | Apply | Location | Skills | Posted |
 |---|---|---|---|---|---|
 | TSC | Hardware Engineering Spring Intern 🇺🇸 🆕 | [Apply](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Plymouth-MA/Hardware-Engineering-Spring-Intern_JR2876-2) | Plymouth, MA | Python, MATLAB | Dec 29, 2026 |
-| Woven | Software Engineer, Embedded (Internship) 🆕 | [Apply](https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02) | Ann Arbor, MI | C++, Docker, Linux, Git | Dec 29, 2026 |
+| Woven | Software Engineer, Embedded (Internship) | [Apply](https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02) | Ann Arbor, MI | C++, Docker, Linux, Git | Dec 29, 2026 |
 | Astera Labs ✓ | Product Applications Engineer Intern (Custom Silicon) | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005) | San Jose, CA | Python, C++ | Dec 25, 2026 |
 | Evolve Technology | Electrical Engineering Intern (Summer 27') | [Apply](https://apply.workable.com/evolv-technology/j/0419C27B80/) | Waltham, Massachuse​tts, United States | Python | Dec 23, 2026 |
 | Johnson Controls ✓ | Controls Systems Engineer Intern | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Controls-Systems-Engineer-Intern_WD30288488) | New Freedom-Pennsylvania-United States… | MATLAB | Dec 21, 2026 |
@@ -392,7 +392,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,095 of 5,108 registered boards returned successfully across 14 ATS platforms (65% of boards attempted, 60% of the full registry) · completed in 1180.6s · 111 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 3,062 of 5,108 registered boards returned successfully across 14 ATS platforms (64% of boards attempted, 59% of the full registry) · completed in 1141.5s · 112 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 
