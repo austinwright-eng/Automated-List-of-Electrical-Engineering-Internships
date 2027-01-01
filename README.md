@@ -8,7 +8,7 @@
 
 ### 385 open roles (260 listed below) · 18 new this week
 
-4,811 employers tracked · data as of Jan 01, 2027 at 01:19 UTC
+4,811 employers tracked · data as of Jan 01, 2027 at 01:49 UTC
 
 _333 have a cycle the employer stated · 52 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -305,7 +305,7 @@ These postings never name a cycle — not in the title, not in the posting text 
 
 | Company | Role | Apply | Location | Skills | Posted |
 |---|---|---|---|---|---|
-| TSC | Hardware Engineering Spring Intern 🇺🇸 🆕 | [Apply](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Plymouth-MA/Hardware-Engineering-Spring-Intern_JR2876-2) | Plymouth, MA | Python, MATLAB | Dec 29, 2026 |
+| TSC | Hardware Engineering Spring Intern 🇺🇸 | [Apply](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Plymouth-MA/Hardware-Engineering-Spring-Intern_JR2876-2) | Plymouth, MA | Python, MATLAB | Dec 29, 2026 |
 | Woven | Software Engineer, Embedded (Internship) | [Apply](https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02) | Ann Arbor, MI | C++, Docker, Linux, Git | Dec 29, 2026 |
 | Astera Labs ✓ | Product Applications Engineer Intern (Custom Silicon) | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005) | San Jose, CA | Python, C++ | Dec 25, 2026 |
 | Evolve Technology | Electrical Engineering Intern (Summer 27') | [Apply](https://apply.workable.com/evolv-technology/j/0419C27B80/) | Waltham, Massachuse​tts, United States | Python | Dec 23, 2026 |
@@ -387,7 +387,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,107 of 5,108 registered boards returned successfully across 14 ATS platforms (65% of boards attempted, 60% of the full registry) · completed in 1159.7s · 113 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 3,096 of 5,108 registered boards returned successfully across 14 ATS platforms (65% of boards attempted, 60% of the full registry) · completed in 1166.9s · 116 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 
