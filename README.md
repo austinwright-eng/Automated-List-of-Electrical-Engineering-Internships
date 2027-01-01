@@ -8,7 +8,7 @@
 
 ### 385 open roles (260 listed below) · 18 new this week
 
-4,811 employers tracked · data as of Jan 01, 2027 at 04:49 UTC
+4,811 employers tracked · data as of Jan 01, 2027 at 05:19 UTC
 
 _333 have a cycle the employer stated · 52 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -118,7 +118,7 @@ If it helps you, a star means a lot and tells me to keep going.
 | AECOM | Electrical Engineering Intern | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000166991679) | Chicago, IL, United States (Hybrid) | No skills listed | Dec 14, 2026 |
 | Chemours | Electrical Engineer Co-Op | [Apply](https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---WV---Parkersburg/Electrical-Engineer-Co-Op_JR15436) | US - WV - Parkersburg | No skills listed | Dec 11, 2026 |
 | Amazon ✓ | Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo 🇺🇸 | [Apply](https://www.amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo) | Redmond, Washington, USA | Python, C++, Verilog | Dec 11, 2026 |
-| Hermeus | Avionics Manufactur​ing Engineering Intern - Summer 2027 🇺🇸 🆕 | [Apply](https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246) | Atlanta, GA | No skills listed | Dec 10, 2026 |
+| Hermeus | Avionics Manufactur​ing Engineering Intern - Summer 2027 🇺🇸 | [Apply](https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246) | Atlanta, GA | No skills listed | Dec 10, 2026 |
 | Ralliant | Silicon Photonics Engineering Intern (Summer 2027) | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11317) | Beaverton, OR, United States | Python, MATLAB | Dec 10, 2026 |
 | Samsung Research America ✓ | 2027 Summer Intern, Wireless Connectivity & AI Incubation Research | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002) | 6105 Tennyson Pkwy +2 more | Python, Java, C++, Rust | Dec 09, 2026 |
 | Zebra Technologies ✓ | 2027 Summer Internship (US) - Firmware / Software Engineer 🛂 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Firmware---Software-Engineer_JR104265) | Lincolnshi​re, Illinois | C++ | Dec 07, 2026 |
@@ -387,7 +387,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,118 of 5,108 registered boards returned successfully across 14 ATS platforms (66% of boards attempted, 61% of the full registry) · completed in 1125.6s · 114 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 3,121 of 5,108 registered boards returned successfully across 14 ATS platforms (66% of boards attempted, 61% of the full registry) · completed in 1140.8s · 114 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 
