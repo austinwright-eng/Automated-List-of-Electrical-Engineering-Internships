@@ -6,11 +6,11 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/austinwright-eng/Automated-List-of-Electrical-Engineering-Internships/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/austinwright-eng/Automated-List-of-Electrical-Engineering-Internships/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Faustinwright-eng.github.io%2FAutomated-List-of-Electrical-Engineering-Internships%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%2030%20min-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/feed.xml)
 
-### 383 open roles (260 listed below) · 14 new this week
+### 384 open roles (261 listed below) · 15 new this week
 
-4,811 employers tracked · data as of Jan 01, 2027 at 15:19 UTC
+4,811 employers tracked · data as of Jan 01, 2027 at 15:50 UTC
 
-_333 have a cycle the employer stated · 50 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
+_334 have a cycle the employer stated · 50 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
 **[🖥️ Live dashboard](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/)** · **[📡 RSS](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/feed.xml)** · **[⚙️ JSON API](https://austinwright-eng.github.io/Automated-List-of-Electrical-Engineering-Internships/api/jobs.json)**
 
@@ -86,10 +86,11 @@ If it helps you, a star means a lot and tells me to keep going.
 
 ---
 
-## Summer 2027  (194 employer-stated)
+## Summer 2027  (195 employer-stated)
 
 | Company | Role | Apply | Location | Skills | Posted |
 |---|---|---|---|---|---|
+| STV ✓ | Electrical Engineering Intern - Summer 2027 🛂 🆕 | [Apply](https://stvinc.wd5.myworkdayjobs.com/stv/job/Empire-State-Building-New-York-New-York/Electrical-Engineering-Intern---Summer-2027_JR6696) | Empire State Building +2 more | No skills listed | Dec 31, 2026 |
 | Amazon ✓ | Cloud Hardware Development Engineer intern, Summer 2027 🆕 | [Apply](https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027) | Seattle, Washington, USA | Python, MATLAB | Dec 31, 2026 |
 | Samsung Research America ✓ | 2027 Summer Intern, AI Wireless Research 🆕 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002) | 6105 Tennyson Pkwy +2 more | Python, PyTorch, scikit-learn, Pandas | Dec 31, 2026 |
 | Nuro ✓ | 2027 Summer Intern, Embedded Software Engineer 🆕 | [Apply](https://nuro.ai/careersitem?gh_jid=8470421) | Mountain View, California (HQ) | C++ | Dec 30, 2026 |
@@ -387,7 +388,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,106 of 5,108 registered boards returned successfully across 14 ATS platforms (65% of boards attempted, 60% of the full registry) · completed in 1149.9s · 113 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
+_Engine (last run): 3,158 of 5,108 registered boards returned successfully across 14 ATS platforms (66% of boards attempted, 61% of the full registry) · completed in 1179.5s · 119 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles · Workday coverage degraded, with some previously listed roles unverified._
 
 ## How this list is built
 
